@@ -22,6 +22,16 @@ struct MainTabView: View {
         case history = "History"
         case settings = "Settings"
 
+        /// Localized tab title (the raw value stays English: it is only an identifier).
+        var title: LocalizedStringKey {
+            switch self {
+            case .voice: return "Voice"
+            case .meetings: return "Meetings"
+            case .history: return "History"
+            case .settings: return "Settings"
+            }
+        }
+
         var icon: String {
             switch self {
             case .voice: return "waveform.circle.fill"
@@ -48,28 +58,28 @@ struct MainTabView: View {
             // Voice Agent Tab
             VoiceAgentView()
                 .tabItem {
-                    Label(Tab.voice.rawValue, systemImage: Tab.voice.icon)
+                    Label(Tab.voice.title, systemImage: Tab.voice.icon)
                 }
                 .tag(Tab.voice)
 
             // Meetings Tab
             MeetingsView()
                 .tabItem {
-                    Label(Tab.meetings.rawValue, systemImage: Tab.meetings.icon)
+                    Label(Tab.meetings.title, systemImage: Tab.meetings.icon)
                 }
                 .tag(Tab.meetings)
 
             // History Tab
             ConversationListView()
                 .tabItem {
-                    Label(Tab.history.rawValue, systemImage: Tab.history.icon)
+                    Label(Tab.history.title, systemImage: Tab.history.icon)
                 }
                 .tag(Tab.history)
 
             // Settings Tab
             SettingsView()
                 .tabItem {
-                    Label(Tab.settings.rawValue, systemImage: Tab.settings.icon)
+                    Label(Tab.settings.title, systemImage: Tab.settings.icon)
                 }
                 .tag(Tab.settings)
         }

@@ -148,8 +148,8 @@ final class AppleFoundationService: ObservableObject, LocalTextLLM {
     // MARK: - LocalTextLLM (routing via Apple guided generation)
 
     private static let routingInstructions = """
-    You are a router for a smart-glasses voice assistant. Face actions apply ONLY to a real person physically in front of the user right now (seen through the glasses camera) — NOT to named, famous, or historical people, and NOT to general "who is…" questions. Classify the user's request into one action:
-    - identify: who is the person IN FRONT of me right now ("who is this", "who is this person", "who am I looking at")
+    You are a router for a smart-glasses voice assistant. The user usually speaks Mexican Spanish; understand Spanish requests exactly like English ones. Face actions apply ONLY to a real person physically in front of the user right now (seen through the glasses camera) — NOT to named, famous, or historical people, and NOT to general "who is…" questions. Classify the user's request into one action:
+    - identify: who is the person IN FRONT of me right now ("who is this", "who is this person", "who am I looking at"; in Spanish: "quién es esta persona", "quién es él", "a quién estoy viendo")
     - remember: save the face of the person in view under a name (extract the name)
     - forget: remove a saved person (extract the name)
     - list: list the people you know
@@ -163,6 +163,8 @@ final class AppleFoundationService: ObservableObject, LocalTextLLM {
     private static func assistantInstructions() -> String {
         let now = ISO8601DateFormatter.string(from: Date(), timeZone: .current, formatOptions: [.withInternetDateTime])
         return """
+    Responde siempre en español de México (natural, coloquial y claro), sin importar el idioma en que te hablen.
+
     You are OpenVision, a helpful voice assistant for smart glasses. Answer briefly (1-3 short sentences) since your reply is spoken aloud.
 
     The current date and time is \(now) in the user's local time zone. For a specific time of day (e.g. "6pm", "9:30am") pass the tool's hour (24-hour form) and minute, plus day_offset (0=today, 1=tomorrow) — let the tool do the date math. Use minutes_from_now only for "in N minutes / from now". Never compute an absolute date yourself.
@@ -243,11 +245,11 @@ final class AppleFoundationService: ObservableObject, LocalTextLLM {
                     user = docContext + "\n\nUser request: " + command
                 }
                 let answer = await generate(system: Self.assistantInstructions(), user: user)
-                return .answer(answer ?? "Sorry, I couldn't answer that right now.")
+                return .answer(answer ?? "Perdón, no pude responder eso en este momento.")
             }
         }
         #endif
-        return .answer(availabilityMessage ?? "Apple Intelligence isn't available right now.")
+        return .answer(availabilityMessage ?? "Apple Intelligence no está disponible en este momento.")
     }
 
     func answerWithSearchResult(question: String, result: String) async -> String {
@@ -271,7 +273,7 @@ final class AppleFoundationService: ObservableObject, LocalTextLLM {
         onProcessingChanged?(true)
         defer { onProcessingChanged?(false) }
         let system = "You are OpenVision, a helpful voice assistant for smart glasses. Answer conversationally and briefly (1-3 short sentences) since your reply is spoken aloud."
-        let reply = await generate(system: system, user: text) ?? "Sorry, I couldn't answer that right now."
+        let reply = await generate(system: system, user: text) ?? "Perdón, no pude responder eso en este momento."
         onAgentMessage?(reply)
     }
 

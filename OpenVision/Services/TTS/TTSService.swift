@@ -41,7 +41,7 @@ final class TTSService: NSObject, ObservableObject {
 
     private var selectedVoice: AVSpeechSynthesisVoice? { Self.userVoice }
 
-    /// The Apple voice chosen in Settings, or the default English voice. Also used by the cloud
+    /// The Apple voice chosen in Settings, or the default Mexican Spanish voice. Also used by the cloud
     /// voices' Apple fallback, so the choice lives in one place.
     static var userVoice: AVSpeechSynthesisVoice? {
         // Check if user has selected a specific voice
@@ -50,12 +50,14 @@ final class TTSService: NSObject, ObservableObject {
             return voice
         }
 
-        // Fall back to default English voice
-        return AVSpeechSynthesisVoice(language: "en-US")
+        // Fall back to the default Mexican Spanish voice, then any Spanish voice, then English
+        return AVSpeechSynthesisVoice(language: Constants.Voice.speechLocale)
+            ?? AVSpeechSynthesisVoice.speechVoices().first(where: { $0.language.hasPrefix("es") })
+            ?? AVSpeechSynthesisVoice(language: "en-US")
     }
 
     /// Get all available voices for a language
-    static func availableVoices(for languageCode: String = "en") -> [AVSpeechSynthesisVoice] {
+    static func availableVoices(for languageCode: String = "es") -> [AVSpeechSynthesisVoice] {
         return AVSpeechSynthesisVoice.speechVoices()
             .filter { $0.language.hasPrefix(languageCode) }
             .sorted { v1, v2 in
@@ -70,10 +72,10 @@ final class TTSService: NSObject, ObservableObject {
     /// Get display name for a voice quality
     static func qualityDisplayName(_ quality: AVSpeechSynthesisVoiceQuality) -> String {
         switch quality {
-        case .default: return "Default"
-        case .enhanced: return "Enhanced"
+        case .default: return "Estándar"
+        case .enhanced: return "Mejorada"
         case .premium: return "Premium"
-        @unknown default: return "Unknown"
+        @unknown default: return "Desconocida"
         }
     }
 

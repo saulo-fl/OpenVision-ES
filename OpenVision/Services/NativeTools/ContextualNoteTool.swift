@@ -24,7 +24,7 @@ struct ContextualNoteTool: NativeTool {
         switch (args["action"] as? String ?? "list").lowercased() {
         case "save", "note", "remember":
             guard let content = (args["content"] as? String)?.trimmingCharacters(in: .whitespaces), !content.isEmpty else {
-                return "What should I note down?"
+                return "¿Qué quieres que anote?"
             }
             let tags = (args["tags"] as? String ?? "")
                 .split(separator: ",").map { $0.trimmingCharacters(in: .whitespaces).lowercased() }.filter { !$0.isEmpty }
@@ -34,50 +34,50 @@ struct ContextualNoteTool: NativeTool {
                 latitude: loc?.coordinate.latitude, longitude: loc?.coordinate.longitude,
                 locationName: place, createdAt: Date())
             ContextualNoteStore.shared.save(note)
-            var response = "Noted"
-            if let place { response += " at \(place)" }
-            if !tags.isEmpty { response += " (tagged: \(tags.joined(separator: ", ")))" }
+            var response = "Anotado"
+            if let place { response += " en \(place)" }
+            if !tags.isEmpty { response += " (etiquetas: \(tags.joined(separator: ", ")))" }
             return response + "."
 
         case "search", "find":
             let query = (args["query"] as? String ?? "").lowercased()
-            guard !query.isEmpty else { return "What should I search your notes for?" }
+            guard !query.isEmpty else { return "¿Qué quieres buscar en tus notas?" }
             let results = ContextualNoteStore.shared.search(query)
-            guard !results.isEmpty else { return "No notes match '\(query)'." }
+            guard !results.isEmpty else { return "Ninguna nota coincide con '\(query)'." }
             // Send the FULL text of the top matches so the model can actually reason over long notes
             // (not just a truncated preview). Bounded to 3 so context stays small.
             let top = results.prefix(3).map(Self.fullText).joined(separator: "\n---\n")
-            let more = results.count > 3 ? "\n(plus \(results.count - 3) more match.)" : ""
-            return "Found \(results.count) note\(results.count == 1 ? "" : "s"):\n\(top)\(more)"
+            let more = results.count > 3 ? "\n(y \(results.count - 3) más.)" : ""
+            return "Encontré \(results.count) nota\(results.count == 1 ? "" : "s"):\n\(top)\(more)"
 
         case "list", "recent":
             let notes = ContextualNoteStore.shared.recent(10)
-            guard !notes.isEmpty else { return "No notes saved yet." }
-            return "\(notes.count) recent: " + notes.prefix(5).map(Self.describe).joined(separator: "; ")
+            guard !notes.isEmpty else { return "Todavía no hay notas guardadas." }
+            return "\(notes.count) recientes: " + notes.prefix(5).map(Self.describe).joined(separator: "; ")
 
         case "delete":
             let query = (args["query"] as? String ?? args["content"] as? String ?? "").lowercased()
-            guard !query.isEmpty else { return "Which note? Give me a keyword." }
+            guard !query.isEmpty else { return "¿Cuál nota? Dame una palabra clave." }
             let n = ContextualNoteStore.shared.deleteMatching(query)
-            return n > 0 ? "Deleted \(n) note\(n == 1 ? "" : "s")." : "No notes match '\(query)'."
+            return n > 0 ? "Borré \(n) nota\(n == 1 ? "" : "s")." : "Ninguna nota coincide con '\(query)'."
 
         default:
-            return "Use save, search, list, or delete."
+            return "Puedo guardar, buscar, listar o borrar notas."
         }
     }
 
     /// Short preview (for the recent list).
     private static func describe(_ note: ContextualNote) -> String {
         var d = String(note.content.prefix(50))
-        if let loc = note.locationName { d += " (at \(loc))" }
-        return d + " — \(note.timeAgo) ago"
+        if let loc = note.locationName { d += " (en \(loc))" }
+        return d + " — hace \(note.timeAgo)"
     }
 
     /// Full note text + context (for search, so the model can reason over long notes).
     private static func fullText(_ note: ContextualNote) -> String {
         var d = note.content
-        if let loc = note.locationName { d += " — at \(loc)" }
-        return d + " (\(note.timeAgo) ago)"
+        if let loc = note.locationName { d += " — en \(loc)" }
+        return d + " (hace \(note.timeAgo))"
     }
 }
 
@@ -97,7 +97,7 @@ struct ContextualNote: Codable, Identifiable {
         if s < 60 { return "\(s)s" }
         if s < 3600 { return "\(s/60)m" }
         if s < 86400 { return "\(s/3600)h" }
-        return "\(s/86400)d"
+        return "\(s/86400) d"
     }
 }
 

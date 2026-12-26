@@ -28,19 +28,19 @@ enum AIBackendType: String, Codable, CaseIterable {
     var description: String {
         switch self {
         case .openClaw:
-            return "Wake word activation, 56+ tools, task execution"
+            return String(localized: "Wake word activation, 56+ tools, task execution")
         case .geminiLive:
-            return "Real-time voice + vision, continuous conversation"
+            return String(localized: "Real-time voice + vision, continuous conversation")
         case .openAI:
-            return "GPT — cloud text + vision (API key or ChatGPT subscription)"
+            return String(localized: "GPT — cloud text + vision (API key or ChatGPT subscription)")
         case .grok:
-            return "xAI Grok — cloud text + vision (API key or SuperGrok)"
+            return String(localized: "xAI Grok — cloud text + vision (API key or SuperGrok)")
         case .hermes:
-            return "Your Hermes Agent server — its tools, memory and skills"
+            return String(localized: "Your Hermes Agent server — its tools, memory and skills")
         case .appleFoundation:
-            return "On-device Apple model — private, no download (iOS 26+)"
+            return String(localized: "On-device Apple model — private, no download (iOS 26+)")
         case .localGemma:
-            return "On-device Gemma 4 — private, offline, no API cost"
+            return String(localized: "On-device Gemma 4 — private, offline, no API cost")
         }
     }
 
@@ -66,15 +66,15 @@ enum OpenAIAuthMode: String, Codable, CaseIterable, Identifiable {
     var id: String { rawValue }
     var displayName: String {
         switch self {
-        case .apiKey: return "API Key"
-        case .chatGPTSubscription: return "ChatGPT Subscription"
+        case .apiKey: return String(localized: "API Key")
+        case .chatGPTSubscription: return String(localized: "ChatGPT Subscription")
         }
     }
     /// The trade-off, shown where the choice is made.
     var summary: String {
         switch self {
-        case .apiKey: return "Pay per use. Works with live video and OpenAI-compatible services."
-        case .chatGPTSubscription: return "Use your Plus or Pro plan. Text and photos; no live video."
+        case .apiKey: return String(localized: "Pay per use. Works with live video and OpenAI-compatible services.")
+        case .chatGPTSubscription: return String(localized: "Use your Plus or Pro plan. Text and photos; no live video.")
         }
     }
     var icon: String {
@@ -94,15 +94,15 @@ enum GrokAuthMode: String, Codable, CaseIterable, Identifiable {
     var id: String { rawValue }
     var displayName: String {
         switch self {
-        case .apiKey: return "API Key"
-        case .superGrok: return "SuperGrok Subscription"
+        case .apiKey: return String(localized: "API Key")
+        case .superGrok: return String(localized: "SuperGrok Subscription")
         }
     }
     /// The trade-off, shown where the choice is made.
     var summary: String {
         switch self {
-        case .apiKey: return "Pay per use with xAI API credits."
-        case .superGrok: return "Use your SuperGrok plan. Text and photos."
+        case .apiKey: return String(localized: "Pay per use with xAI API credits.")
+        case .superGrok: return String(localized: "Use your SuperGrok plan. Text and photos.")
         }
     }
     var icon: String {
@@ -122,15 +122,15 @@ enum HermesAuthMode: String, Codable, CaseIterable, Identifiable {
     var id: String { rawValue }
     var displayName: String {
         switch self {
-        case .apiKey: return "API Key"
-        case .password: return "Username & Password"
+        case .apiKey: return String(localized: "API Key")
+        case .password: return String(localized: "Username & Password")
         }
     }
     /// The trade-off, shown where the choice is made.
     var summary: String {
         switch self {
-        case .apiKey: return "Hermes' API server. Stable and documented."
-        case .password: return "Sign in like the web UI. Uses the Desktop app's protocol, which can change between Hermes versions."
+        case .apiKey: return String(localized: "Hermes' API server. Stable and documented.")
+        case .password: return String(localized: "Sign in like the web UI. Uses the Desktop app's protocol, which can change between Hermes versions.")
         }
     }
     var icon: String {
@@ -150,10 +150,10 @@ enum TTSEngineType: String, Codable, CaseIterable, Identifiable {
     var id: String { rawValue }
     var displayName: String {
         switch self {
-        case .appleSystem: return "Apple (system voice)"
-        case .kokoro: return "Kokoro (natural, on-device)"
-        case .grok: return "Grok (natural, cloud)"
-        case .openAI: return "OpenAI (natural, cloud)"
+        case .appleSystem: return String(localized: "Apple (system voice)")
+        case .kokoro: return String(localized: "Kokoro (natural, on-device)")
+        case .grok: return String(localized: "Grok (natural, cloud)")
+        case .openAI: return String(localized: "OpenAI (natural, cloud)")
         }
     }
 }
@@ -407,6 +407,6 @@ struct AppSettings: Codable, Equatable {
     /// (Qwen / SmolVLM / FastVLM / …) instead of a fixed name, so the main-screen pill is accurate.
     var backendDisplayName: String {
         guard aiBackend == .localGemma else { return aiBackend.displayName }
-        return "Local · \(GemmaLocalModel.from(modelId: localGemmaModelId).displayName)"
+        return String(localized: "Local · \(GemmaLocalModel.from(modelId: localGemmaModelId).displayName)")
     }
 }

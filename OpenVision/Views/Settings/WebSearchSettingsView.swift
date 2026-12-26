@@ -26,8 +26,8 @@ struct WebSearchSettingsView: View {
             } footer: {
                 if apiKey.trimmingCharacters(in: .whitespaces).isEmpty {
                     Label(keenableEnabled
-                          ? "No key — web search uses Keenable, then DuckDuckGo if Keenable has no answer."
-                          : "No key — web search falls back to DuckDuckGo, which is weak for live news, prices, and scores.",
+                          ? String(localized: "No key — web search uses Keenable, then DuckDuckGo if Keenable has no answer.")
+                          : String(localized: "No key — web search falls back to DuckDuckGo, which is weak for live news, prices, and scores."),
                           systemImage: "info.circle")
                         .font(.caption).foregroundColor(.secondary)
                 } else {

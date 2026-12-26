@@ -1,0 +1,4769 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "%@ is ready.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ está listo."
+          }
+        }
+      }
+    },
+    "%@, remind me to...": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, recuérdame…"
+          }
+        }
+      }
+    },
+    "%@, search for...": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, busca…"
+          }
+        }
+      }
+    },
+    "%@, take a photo": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, toma una foto"
+          }
+        }
+      }
+    },
+    "%@, what's the weather?": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, ¿qué clima hace?"
+          }
+        }
+      }
+    },
+    "%lld action items": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld pendientes"
+          }
+        }
+      }
+    },
+    "%lld characters": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld caracteres"
+          }
+        }
+      }
+    },
+    "%lld memories": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld recuerdos"
+          }
+        }
+      }
+    },
+    "%lld more in your recent meetings.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld más en tus reuniones recientes."
+          }
+        }
+      }
+    },
+    "%lld sections · %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld secciones · %@"
+          }
+        }
+      }
+    },
+    "1 FPS (Recommended)": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 FPS (recomendado)"
+          }
+        }
+      }
+    },
+    "1 action item": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 pendiente"
+          }
+        }
+      }
+    },
+    "1 minute": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 minuto"
+          }
+        }
+      }
+    },
+    "15 seconds": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "15 segundos"
+          }
+        }
+      }
+    },
+    "2 minutes": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2 minutos"
+          }
+        }
+      }
+    },
+    "30 seconds": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 segundos"
+          }
+        }
+      }
+    },
+    "56+ Tools": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Más de 56 herramientas"
+          }
+        }
+      }
+    },
+    "A short identifier (e.g., 'user_name', 'favorite_color')": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un identificador corto (p. ej., 'user_name', 'favorite_color')"
+          }
+        }
+      }
+    },
+    "ACTIVE": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ACTIVO"
+          }
+        }
+      }
+    },
+    "AI": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IA"
+          }
+        }
+      }
+    },
+    "AI Backend": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Motor de IA"
+          }
+        }
+      }
+    },
+    "AI sees what you see through your glasses.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La IA ve lo que tú ves a través de tus lentes."
+          }
+        }
+      }
+    },
+    "API Key": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clave de API"
+          }
+        }
+      }
+    },
+    "API key configured": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clave de API configurada"
+          }
+        }
+      }
+    },
+    "About": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acerca de"
+          }
+        }
+      }
+    },
+    "Account": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuenta"
+          }
+        }
+      }
+    },
+    "Action items": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pendientes"
+          }
+        }
+      }
+    },
+    "Activation Sound": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sonido de activación"
+          }
+        }
+      }
+    },
+    "Active": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activa"
+          }
+        }
+      }
+    },
+    "Active Device": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dispositivo activo"
+          }
+        }
+      }
+    },
+    "Add Credentials": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agrega tus credenciales"
+          }
+        }
+      }
+    },
+    "Add an OpenAI API key (with credits) in OpenAI Settings to hear samples. A ChatGPT subscription doesn't cover speech.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agrega una clave de API de OpenAI (con créditos) en los ajustes de OpenAI para escuchar muestras. Una suscripción de ChatGPT no cubre la voz."
+          }
+        }
+      }
+    },
+    "Add memories manually to give the AI context about you.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agrega recuerdos manualmente para darle contexto a la IA sobre ti."
+          }
+        }
+      }
+    },
+    "Add to Reminders": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agregar a Recordatorios"
+          }
+        }
+      }
+    },
+    "Added to Reminders": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agregado a Recordatorios"
+          }
+        }
+      }
+    },
+    "Advanced": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avanzado"
+          }
+        }
+      }
+    },
+    "App not appearing in Meta AI": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La app no aparece en Meta AI"
+          }
+        }
+      }
+    },
+    "Apple (system voice)": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple (voz del sistema)"
+          }
+        }
+      }
+    },
+    "Apple Voice": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voz de Apple"
+          }
+        }
+      }
+    },
+    "Apple's built-in system voice. For higher quality, download a Premium/Enhanced voice in iOS Settings → Accessibility → Spoken Content.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voz integrada del sistema de Apple. Para mayor calidad, descarga una voz Premium o Mejorada en Ajustes de iOS → Accesibilidad → Contenido hablado."
+          }
+        }
+      }
+    },
+    "Apple's on-device model — private, offline, no download and no API cost. Requires iOS 26+ on an Apple-Intelligence device (iPhone 15 Pro and newer).": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modelo de Apple en el dispositivo: privado, sin conexión, sin descargas y sin costo de API. Requiere iOS 26+ en un dispositivo compatible con Apple Intelligence (iPhone 15 Pro y posteriores)."
+          }
+        }
+      }
+    },
+    "Apply & send a sample": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplicar y enviar una muestra"
+          }
+        }
+      }
+    },
+    "Are you sure you want to delete '%@'?": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Seguro que quieres eliminar '%@'?"
+          }
+        }
+      }
+    },
+    "Are you sure you want to delete this memory?": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Seguro que quieres eliminar este recuerdo?"
+          }
+        }
+      }
+    },
+    "Auth Token": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token de autenticación"
+          }
+        }
+      }
+    },
+    "Authentication": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autenticación"
+          }
+        }
+      }
+    },
+    "Auto-End Timeout": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fin automático tras"
+          }
+        }
+      }
+    },
+    "Auto-Reconnect": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reconexión automática"
+          }
+        }
+      }
+    },
+    "Automatically end the conversation after this period of silence.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Termina la conversación automáticamente después de este periodo de silencio."
+          }
+        }
+      }
+    },
+    "Back": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atrás"
+          }
+        }
+      }
+    },
+    "Base URL": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "URL base"
+          }
+        }
+      }
+    },
+    "Battery": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Batería"
+          }
+        }
+      }
+    },
+    "Camera Controls": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Controles de la cámara"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
+          }
+        }
+      }
+    },
+    "Capture Photo": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tomar foto"
+          }
+        }
+      }
+    },
+    "Careful: I couldn't save this meeting to the phone's storage. It's in the Meetings tab until you close the app, so share it from there to keep it.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ojo: no pude guardar esta reunión en el almacenamiento del teléfono. Queda en la pestaña Reuniones hasta que cierres la app, así que compártela desde ahí para conservarla."
+          }
+        }
+      }
+    },
+    "ChatGPT Subscription": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suscripción de ChatGPT"
+          }
+        }
+      }
+    },
+    "Check that your Meta App ID is correctly configured.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verifica que tu Meta App ID esté bien configurado."
+          }
+        }
+      }
+    },
+    "Choose AI Backend": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige el motor de IA"
+          }
+        }
+      }
+    },
+    "Choose Your AI": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige tu IA"
+          }
+        }
+      }
+    },
+    "Close other apps that might be using the glasses camera.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cierra otras apps que puedan estar usando la cámara de los lentes."
+          }
+        }
+      }
+    },
+    "Configuration": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configuración"
+          }
+        }
+      }
+    },
+    "Configure your AI backend in Settings and start your first conversation.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configura tu motor de IA en Ajustes y empieza tu primera conversación."
+          }
+        }
+      }
+    },
+    "Configured": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configurado"
+          }
+        }
+      }
+    },
+    "Connect Glasses": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conecta tus lentes"
+          }
+        }
+      }
+    },
+    "Connect With": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectar con"
+          }
+        }
+      }
+    },
+    "Connect your glasses first to record.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Primero conecta tus lentes para grabar."
+          }
+        }
+      }
+    },
+    "Connected": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectado"
+          }
+        }
+      }
+    },
+    "Connected Devices": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dispositivos conectados"
+          }
+        }
+      }
+    },
+    "Connected to %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectado a %@"
+          }
+        }
+      }
+    },
+    "Connecting...": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectando..."
+          }
+        }
+      }
+    },
+    "Connection": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conexión"
+          }
+        }
+      }
+    },
+    "Connection Issues": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Problemas de conexión"
+          }
+        }
+      }
+    },
+    "Connection successful!": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡Conexión exitosa!"
+          }
+        }
+      }
+    },
+    "Continue": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar"
+          }
+        }
+      }
+    },
+    "Conversation": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversación"
+          }
+        }
+      }
+    },
+    "Couldn't capture a photo (streaming: %@, registered: %@). Try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo capturar una foto (transmisión: %@, registrados: %@). Inténtalo de nuevo."
+          }
+        }
+      }
+    },
+    "Couldn't load the voice list: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo cargar la lista de voces: %@"
+          }
+        }
+      }
+    },
+    "Couldn't reconnect the Gemini session: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo reconectar la sesión de Gemini: %@"
+          }
+        }
+      }
+    },
+    "Couldn't reconnect the live session: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo reconectar la sesión en vivo: %@"
+          }
+        }
+      }
+    },
+    "Couldn't save recording": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo guardar la grabación"
+          }
+        }
+      }
+    },
+    "Couldn't start the glasses camera to record.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo iniciar la cámara de los lentes para grabar."
+          }
+        }
+      }
+    },
+    "Custom Instructions": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instrucciones personalizadas"
+          }
+        }
+      }
+    },
+    "Decisions": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Decisiones"
+          }
+        }
+      }
+    },
+    "Default is OpenAI. Point this at any OpenAI-compatible API (OpenRouter, a local server, etc.). No trailing slash.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Por defecto es OpenAI. Apúntalo a cualquier API compatible con OpenAI (OpenRouter, un servidor local, etc.). Sin diagonal al final."
+          }
+        }
+      }
+    },
+    "Delete": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar"
+          }
+        }
+      }
+    },
+    "Delete %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar %@"
+          }
+        }
+      }
+    },
+    "Delete %@?": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Eliminar %@?"
+          }
+        }
+      }
+    },
+    "Delete Kokoro Model": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar modelo Kokoro"
+          }
+        }
+      }
+    },
+    "Delete Memory": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar recuerdo"
+          }
+        }
+      }
+    },
+    "Delete meeting": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar reunión"
+          }
+        }
+      }
+    },
+    "Delete this meeting?": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Eliminar esta reunión?"
+          }
+        }
+      }
+    },
+    "Deleting…": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminando…"
+          }
+        }
+      }
+    },
+    "Device": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dispositivo"
+          }
+        }
+      }
+    },
+    "Device Status": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estado del dispositivo"
+          }
+        }
+      }
+    },
+    "Device tag": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Etiqueta del dispositivo"
+          }
+        }
+      }
+    },
+    "Documents are indexed entirely on-device and never uploaded. Any backend can search them via the search_docs tool.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los documentos se indexan por completo en el dispositivo y nunca se suben. Cualquier motor puede buscarlos con la herramienta search_docs."
+          }
+        }
+      }
+    },
+    "Download": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descarga"
+          }
+        }
+      }
+    },
+    "Download %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descargar %@"
+          }
+        }
+      }
+    },
+    "Download Model": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descargar modelo"
+          }
+        }
+      }
+    },
+    "Download the Kokoro model to hear samples.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descarga el modelo Kokoro para escuchar muestras."
+          }
+        }
+      }
+    },
+    "Downloaded • %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descargado • %@"
+          }
+        }
+      }
+    },
+    "Downloading… %lld%%": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descargando… %lld%%"
+          }
+        }
+      }
+    },
+    "Edit Memory": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar recuerdo"
+          }
+        }
+      }
+    },
+    "Enable Developer Mode in Meta AI app settings, then try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activa el modo desarrollador en los ajustes de la app Meta AI y vuelve a intentarlo."
+          }
+        }
+      }
+    },
+    "Enable Wake Word": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activar palabra clave"
+          }
+        }
+      }
+    },
+    "Endpoint": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Endpoint"
+          }
+        }
+      }
+    },
+    "Ensure your glasses are paired with your iPhone via Bluetooth.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Asegúrate de que tus lentes estén vinculados a tu iPhone por Bluetooth."
+          }
+        }
+      }
+    },
+    "Enter your OpenClaw gateway WebSocket URL and authentication token.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingresa la URL WebSocket del gateway de OpenClaw y tu token de autenticación."
+          }
+        }
+      }
+    },
+    "Enter your gateway URL or API key in Settings": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingresa la URL de tu gateway o tu clave de API en Ajustes"
+          }
+        }
+      }
+    },
+    "Error": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error"
+          }
+        }
+      }
+    },
+    "Examples": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ejemplos"
+          }
+        }
+      }
+    },
+    "Failed to connect to %@: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo conectar a %@: %@"
+          }
+        }
+      }
+    },
+    "Failed to connect: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo conectar: %@"
+          }
+        }
+      }
+    },
+    "Failed to send command: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo enviar el comando: %@"
+          }
+        }
+      }
+    },
+    "Failed to send: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo enviar: %@"
+          }
+        }
+      }
+    },
+    "Failed to start audio capture: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo iniciar la captura de audio: %@"
+          }
+        }
+      }
+    },
+    "Feedback": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retroalimentación"
+          }
+        }
+      }
+    },
+    "From web search to smart home control.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desde buscar en la web hasta controlar tu casa inteligente."
+          }
+        }
+      }
+    },
+    "GPT — cloud text + vision (API key or ChatGPT subscription)": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GPT — texto y visión en la nube (clave de API o suscripción de ChatGPT)"
+          }
+        }
+      }
+    },
+    "Gateway URL": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "URL del gateway"
+          }
+        }
+      }
+    },
+    "Gemini Live Documentation": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documentación de Gemini Live"
+          }
+        }
+      }
+    },
+    "Gemini Live provides real-time voice and vision AI with native audio responses.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemini Live ofrece voz y visión con IA en tiempo real, con respuestas de audio nativo."
+          }
+        }
+      }
+    },
+    "Gemini Settings": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes de Gemini"
+          }
+        }
+      }
+    },
+    "Get API Key": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obtener clave de API"
+          }
+        }
+      }
+    },
+    "Get OpenClaw": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obtener OpenClaw"
+          }
+        }
+      }
+    },
+    "Get Started": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comenzar"
+          }
+        }
+      }
+    },
+    "Get a free Tavily key": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obtén una clave gratis de Tavily"
+          }
+        }
+      }
+    },
+    "GitHub Repository": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repositorio de GitHub"
+          }
+        }
+      }
+    },
+    "Glasses": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lentes"
+          }
+        }
+      }
+    },
+    "Glasses app update hand-off failed: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo entregar la actualización de la app de los lentes: %@"
+          }
+        }
+      }
+    },
+    "Got it. I've saved the transcript, and I'll write up the notes when you next open the app.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listo. Guardé la transcripción y escribiré las notas la próxima vez que abras la app."
+          }
+        }
+      }
+    },
+    "Got it. Writing up the notes.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listo. Estoy escribiendo las notas."
+          }
+        }
+      }
+    },
+    "Grok (natural, cloud)": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grok (natural, en la nube)"
+          }
+        }
+      }
+    },
+    "Grok Account": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuenta de Grok"
+          }
+        }
+      }
+    },
+    "Grok Settings": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes de Grok"
+          }
+        }
+      }
+    },
+    "Grok Voice": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voz de Grok"
+          }
+        }
+      }
+    },
+    "Grok is xAI's natural cloud voice. It uses your Grok sign-in (SuperGrok or API key), follows the language of each reply, and needs an internet connection. Replies are sent to xAI to be spoken.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grok es la voz natural en la nube de xAI. Usa tu inicio de sesión de Grok (SuperGrok o clave de API), sigue el idioma de cada respuesta y necesita conexión a internet. Las respuestas se envían a xAI para decirlas en voz alta."
+          }
+        }
+      }
+    },
+    "Hardware": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hardware"
+          }
+        }
+      }
+    },
+    "Help": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ayuda"
+          }
+        }
+      }
+    },
+    "Hermes API Server Guide": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guía del servidor de API de Hermes"
+          }
+        }
+      }
+    },
+    "Hermes Settings": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes de Hermes"
+          }
+        }
+      }
+    },
+    "Hermes Web UI Guide": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guía de la interfaz web de Hermes"
+          }
+        }
+      }
+    },
+    "Hermes answers with its own tools, memory and skills; replies are spoken briefly.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hermes responde con sus propias herramientas, memoria y habilidades; las respuestas se dicen en voz alta de forma breve."
+          }
+        }
+      }
+    },
+    "Hermes' API server. Stable and documented.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Servidor de API de Hermes. Estable y documentado."
+          }
+        }
+      }
+    },
+    "Higher frame rates use more bandwidth and API quota. 1 FPS is recommended for most use cases.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Más fotogramas por segundo usan más ancho de banda y cuota de la API. Se recomienda 1 FPS para la mayoría de los casos."
+          }
+        }
+      }
+    },
+    "History": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Historial"
+          }
+        }
+      }
+    },
+    "I can't see anything right now. Say 'take a photo' for a quick look, or 'start live video' and I'll watch continuously.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahora mismo no veo nada. Di «toma una foto» para una vista rápida, o «inicia video en vivo» y observaré de forma continua."
+          }
+        }
+      }
+    },
+    "I couldn't get a clear view just now — hold still a second and ask again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No pude ver bien hace un momento: quédate quieto un segundo y vuelve a preguntar."
+          }
+        }
+      }
+    },
+    "I couldn't get a photo from the glasses. Please try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No pude obtener una foto de los lentes. Inténtalo de nuevo."
+          }
+        }
+      }
+    },
+    "I couldn't get a picture from the glasses. Make sure they're connected.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No pude obtener una imagen de los lentes. Asegúrate de que estén conectados."
+          }
+        }
+      }
+    },
+    "I couldn't start taking notes.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No pude empezar a tomar notas."
+          }
+        }
+      }
+    },
+    "I couldn't start the glasses camera": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No pude iniciar la cámara de los lentes"
+          }
+        }
+      }
+    },
+    "I didn't catch anything, so there's nothing to save.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No escuché nada, así que no hay nada que guardar."
+          }
+        }
+      }
+    },
+    "I saved the transcript, but couldn't write the summary.%@ You can try again from the Meetings tab.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardé la transcripción, pero no pude escribir el resumen.%@ Puedes intentarlo de nuevo desde la pestaña Reuniones."
+          }
+        }
+      }
+    },
+    "Identifier": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Identificador"
+          }
+        }
+      }
+    },
+    "Import PDF or Text File": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importar PDF o archivo de texto"
+          }
+        }
+      }
+    },
+    "Import failed": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error al importar"
+          }
+        }
+      }
+    },
+    "Imported Documents": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documentos importados"
+          }
+        }
+      }
+    },
+    "Importing — extracting and indexing…": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importando — extrayendo e indexando…"
+          }
+        }
+      }
+    },
+    "Inactive": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inactiva"
+          }
+        }
+      }
+    },
+    "Incomplete — download again": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Incompleto — vuelve a descargar"
+          }
+        }
+      }
+    },
+    "InfluxDB v2 token": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Token de InfluxDB v2"
+          }
+        }
+      }
+    },
+    "Initializing voice…": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Iniciando la voz…"
+          }
+        }
+      }
+    },
+    "Input Audio": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Audio de entrada"
+          }
+        }
+      }
+    },
+    "Install/Update Glasses App": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instalar o actualizar la app de los lentes"
+          }
+        }
+      }
+    },
+    "Jetsam headroom": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Margen de Jetsam"
+          }
+        }
+      }
+    },
+    "Keenable (optional)": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keenable (opcional)"
+          }
+        }
+      }
+    },
+    "Keenable API Key (optional)": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clave de API de Keenable (opcional)"
+          }
+        }
+      }
+    },
+    "Keenable data policy": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Política de datos de Keenable"
+          }
+        }
+      }
+    },
+    "Keep the app open during download and use Wi-Fi. Voices download automatically the first time you use them.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mantén la app abierta durante la descarga y usa Wi-Fi. Las voces se descargan solas la primera vez que las uses."
+          }
+        }
+      }
+    },
+    "Key": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clave"
+          }
+        }
+      }
+    },
+    "Kokoro (natural, on-device)": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kokoro (natural, en el dispositivo)"
+          }
+        }
+      }
+    },
+    "Kokoro Model": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modelo Kokoro"
+          }
+        }
+      }
+    },
+    "Kokoro Voice": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voz de Kokoro"
+          }
+        }
+      }
+    },
+    "Kokoro is a natural, on-device neural voice — private and offline. Download its model (~600 MB) under Kokoro Model, then it runs entirely on-device.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kokoro es una voz neuronal natural en el dispositivo: privada y sin conexión. Descarga su modelo (~600 MB) en Modelo Kokoro y luego funciona por completo en el dispositivo."
+          }
+        }
+      }
+    },
+    "Kokoro-82M is a natural on-device neural voice running via Apple MLX — private and offline once downloaded (~600 MB). Best paired with the Apple Intelligence backend, or when the local Gemma model isn't loaded, to leave memory headroom.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kokoro-82M es una voz neuronal natural que corre en el dispositivo con Apple MLX: privada y sin conexión una vez descargada (~600 MB). Va mejor con el motor Apple Intelligence, o cuando el modelo local Gemma no está cargado, para dejar margen de memoria."
+          }
+        }
+      }
+    },
+    "LIVE": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "EN VIVO"
+          }
+        }
+      }
+    },
+    "Language": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idioma"
+          }
+        }
+      }
+    },
+    "Language: %@. Or say “Ok Vision, start taking notes”. Transcription runs on your phone; when you stop, the transcript goes to %@ to write the summary.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idioma: %@. O di “Ok Vision, empieza a tomar notas”. La transcripción se hace en tu teléfono; al detenerla, la transcripción se envía a %@ para escribir el resumen."
+          }
+        }
+      }
+    },
+    "Leave empty to use it without a key": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Déjalo vacío para usarlo sin clave"
+          }
+        }
+      }
+    },
+    "Length": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duración"
+          }
+        }
+      }
+    },
+    "Listen through the glasses when worn": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escuchar por los lentes cuando los traigas puestos"
+          }
+        }
+      }
+    },
+    "Listening...": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escuchando..."
+          }
+        }
+      }
+    },
+    "Listening…": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escuchando…"
+          }
+        }
+      }
+    },
+    "Listening… say %@ to finish.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escuchando… di %@ para terminar."
+          }
+        }
+      }
+    },
+    "Live Video": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video en vivo"
+          }
+        }
+      }
+    },
+    "Live video mode active": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modo de video en vivo activado"
+          }
+        }
+      }
+    },
+    "Live video mode active, on device": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modo de video en vivo activado, en el dispositivo"
+          }
+        }
+      }
+    },
+    "Live video mode ended": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modo de video en vivo terminado"
+          }
+        }
+      }
+    },
+    "Local Models": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modelos locales"
+          }
+        }
+      }
+    },
+    "Local · %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Local · %@"
+          }
+        }
+      }
+    },
+    "Low power mode": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modo de bajo consumo"
+          }
+        }
+      }
+    },
+    "Make sure Meta AI app is installed and you're signed in.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Asegúrate de que la app Meta AI esté instalada y de haber iniciado sesión."
+          }
+        }
+      }
+    },
+    "Make sure you have good lighting and stable Bluetooth connection.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Asegúrate de tener buena iluminación y una conexión Bluetooth estable."
+          }
+        }
+      }
+    },
+    "Meeting": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reunión"
+          }
+        }
+      }
+    },
+    "Meeting Notes": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notas de reunión"
+          }
+        }
+      }
+    },
+    "Meeting notes are running. Stop them first.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las notas de reunión están en curso. Detenlas primero."
+          }
+        }
+      }
+    },
+    "Meeting notes stopped: %@ What was transcribed is saved.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se detuvieron las notas de reunión: %@ Lo que se alcanzó a transcribir está guardado."
+          }
+        }
+      }
+    },
+    "Meetings": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reuniones"
+          }
+        }
+      }
+    },
+    "Memories": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recuerdos"
+          }
+        }
+      }
+    },
+    "Memory": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memoria"
+          }
+        }
+      }
+    },
+    "Meta AI app not opening": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La app Meta AI no abre"
+          }
+        }
+      }
+    },
+    "Meta Wearables Documentation": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documentación de Meta Wearables"
+          }
+        }
+      }
+    },
+    "Microphone": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Micrófono"
+          }
+        }
+      }
+    },
+    "Model": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modelo"
+          }
+        }
+      }
+    },
+    "Model ready": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modelo listo"
+          }
+        }
+      }
+    },
+    "Models available on your plan. Smaller models answer faster, which matters for voice.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modelos disponibles en tu plan. Los más pequeños responden más rápido, lo cual importa para la voz."
+          }
+        }
+      }
+    },
+    "My Documents": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mis documentos"
+          }
+        }
+      }
+    },
+    "Never": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nunca"
+          }
+        }
+      }
+    },
+    "New Memory": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuevo recuerdo"
+          }
+        }
+      }
+    },
+    "Next": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siguiente"
+          }
+        }
+      }
+    },
+    "No conversations yet": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no hay conversaciones"
+          }
+        }
+      }
+    },
+    "No devices found": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se encontraron dispositivos"
+          }
+        }
+      }
+    },
+    "No documents yet. Import a manual, recipe, or guide — then ask about it by voice: “what does my router manual say about error 5?”": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no hay documentos. Importa un manual, receta o guía y luego pregunta por voz: “¿qué dice el manual de mi router sobre el error 5?”"
+          }
+        }
+      }
+    },
+    "No key — web search falls back to DuckDuckGo, which is weak for live news, prices, and scores.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin clave: la búsqueda web recurre a DuckDuckGo, que es débil para noticias, precios y resultados en vivo."
+          }
+        }
+      }
+    },
+    "No key — web search uses Keenable, then DuckDuckGo if Keenable has no answer.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin clave: la búsqueda web usa Keenable y, si no responde, DuckDuckGo."
+          }
+        }
+      }
+    },
+    "No meetings mention “%@”.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ninguna reunión menciona “%@”."
+          }
+        }
+      }
+    },
+    "No memories yet": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no hay recuerdos"
+          }
+        }
+      }
+    },
+    "No multi-GB download — managed by iOS": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin descargas de varios GB — lo administra iOS"
+          }
+        }
+      }
+    },
+    "No summary yet": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún sin resumen"
+          }
+        }
+      }
+    },
+    "No turns recorded yet.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no hay turnos registrados."
+          }
+        }
+      }
+    },
+    "Non-reasoning models answer fastest, which matters for voice.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los modelos sin razonamiento responden más rápido, lo cual importa para la voz."
+          }
+        }
+      }
+    },
+    "Not configured": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin configurar"
+          }
+        }
+      }
+    },
+    "Not downloaded": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No descargado"
+          }
+        }
+      }
+    },
+    "Nothing was transcribed.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se transcribió nada."
+          }
+        }
+      }
+    },
+    "OK": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aceptar"
+          }
+        }
+      }
+    },
+    "Off": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desactivado"
+          }
+        }
+      }
+    },
+    "Okay, I'll describe what I see as you go.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Va, te iré describiendo lo que veo."
+          }
+        }
+      }
+    },
+    "Okay, I'll watch quietly.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Va, observaré en silencio."
+          }
+        }
+      }
+    },
+    "On": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activado"
+          }
+        }
+      }
+    },
+    "On-device Apple model — private, no download (iOS 26+)": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modelo de Apple en el dispositivo — privado, sin descargas (iOS 26+)"
+          }
+        }
+      }
+    },
+    "On-device Gemma 4 — private, offline, no API cost": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemma 4 en el dispositivo — privado, sin conexión y sin costo de API"
+          }
+        }
+      }
+    },
+    "One moment. I'm downloading the speech model for this language first. That only happens once.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un momento. Primero estoy descargando el modelo de voz para este idioma. Solo pasa una vez."
+          }
+        }
+      }
+    },
+    "Only listen after wake phrase": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escuchar solo después de la frase de activación"
+          }
+        }
+      }
+    },
+    "Open action items": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pendientes abiertos"
+          }
+        }
+      }
+    },
+    "OpenAI (natural, cloud)": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OpenAI (natural, en la nube)"
+          }
+        }
+      }
+    },
+    "OpenAI API Key": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clave de API de OpenAI"
+          }
+        }
+      }
+    },
+    "OpenAI Settings": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes de OpenAI"
+          }
+        }
+      }
+    },
+    "OpenAI Voice": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voz de OpenAI"
+          }
+        }
+      }
+    },
+    "OpenAI is a cloud backend for text and vision (photos). Useful for verifying the cloud command + camera path.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OpenAI es un motor en la nube para texto y visión (fotos). Útil para verificar el comando en la nube y la ruta de la cámara."
+          }
+        }
+      }
+    },
+    "OpenAI's natural cloud voice (%@). It needs an OpenAI API key with credits — a ChatGPT subscription doesn't cover speech. Replies are sent to OpenAI to be spoken.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voz natural en la nube de OpenAI (%@). Necesita una clave de API de OpenAI con créditos: una suscripción de ChatGPT no cubre la voz. Las respuestas se envían a OpenAI para decirlas en voz alta."
+          }
+        }
+      }
+    },
+    "OpenClaw Settings": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes de OpenClaw"
+          }
+        }
+      }
+    },
+    "OpenClaw for tools & tasks, or Gemini Live for conversation": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OpenClaw para herramientas y tareas, o Gemini Live para conversar"
+          }
+        }
+      }
+    },
+    "OpenClaw offers more tools and privacy. Gemini Live has lower latency.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OpenClaw ofrece más herramientas y privacidad. Gemini Live tiene menos latencia."
+          }
+        }
+      }
+    },
+    "OpenClaw runs on your local machine or cloud server. It provides 56+ tools for task automation.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OpenClaw corre en tu computadora o en un servidor en la nube. Ofrece más de 56 herramientas para automatizar tareas."
+          }
+        }
+      }
+    },
+    "OpenVision is open source under the MIT license.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OpenVision es de código abierto bajo la licencia MIT."
+          }
+        }
+      }
+    },
+    "Opening Meta AI...": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abriendo Meta AI..."
+          }
+        }
+      }
+    },
+    "Output Audio": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Audio de salida"
+          }
+        }
+      }
+    },
+    "Output Voice": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voz de salida"
+          }
+        }
+      }
+    },
+    "Pay per use with xAI API credits.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pago por uso con créditos de la API de xAI."
+          }
+        }
+      }
+    },
+    "Pay per use. Works with live video and OpenAI-compatible services.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pago por uso. Funciona con video en vivo y servicios compatibles con OpenAI."
+          }
+        }
+      }
+    },
+    "Play chime on wake word": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reproducir un tono al detectar la palabra clave"
+          }
+        }
+      }
+    },
+    "Play sample of %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reproducir muestra de %@"
+          }
+        }
+      }
+    },
+    "Please configure %@ in Settings": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configura %@ en Ajustes"
+          }
+        }
+      }
+    },
+    "Please configure your Gemini or OpenAI API key in settings": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configura tu clave de API de Gemini o de OpenAI en ajustes"
+          }
+        }
+      }
+    },
+    "Please connect your glasses first": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Primero conecta tus lentes"
+          }
+        }
+      }
+    },
+    "Poor video quality": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mala calidad de video"
+          }
+        }
+      }
+    },
+    "Powerful Features": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funciones potentes"
+          }
+        }
+      }
+    },
+    "Privacy First": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacidad ante todo"
+          }
+        }
+      }
+    },
+    "Private & on-device — nothing leaves your phone": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privado y en el dispositivo — nada sale de tu teléfono"
+          }
+        }
+      }
+    },
+    "Push to InfluxDB": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enviar a InfluxDB"
+          }
+        }
+      }
+    },
+    "Pushing": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enviando"
+          }
+        }
+      }
+    },
+    "Quick Setup": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configuración rápida"
+          }
+        }
+      }
+    },
+    "Re-download Model": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volver a descargar modelo"
+          }
+        }
+      }
+    },
+    "Ready": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listo"
+          }
+        }
+      }
+    },
+    "Real-time voice + vision, continuous conversation": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voz y visión en tiempo real, conversación continua"
+          }
+        }
+      }
+    },
+    "Recent turns": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turnos recientes"
+          }
+        }
+      }
+    },
+    "Record point of view": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grabar punto de vista"
+          }
+        }
+      }
+    },
+    "Recording failed to start: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo iniciar la grabación: %@"
+          }
+        }
+      }
+    },
+    "Register App": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registrar app"
+          }
+        }
+      }
+    },
+    "Register with Meta AI app to access your glasses": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regístrate con la app Meta AI para acceder a tus lentes"
+          }
+        }
+      }
+    },
+    "Register your Meta Ray-Bans (or use iPhone camera)": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registra tus Meta Ray-Ban (o usa la cámara del iPhone)"
+          }
+        }
+      }
+    },
+    "Registered": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registrado"
+          }
+        }
+      }
+    },
+    "Registration": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registro"
+          }
+        }
+      }
+    },
+    "Registration Issues": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Problemas de registro"
+          }
+        }
+      }
+    },
+    "Registration fails": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El registro falla"
+          }
+        }
+      }
+    },
+    "Registration opens the Meta AI app where you'll grant OpenVision access to your glasses.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El registro abre la app Meta AI, donde darás a OpenVision acceso a tus lentes."
+          }
+        }
+      }
+    },
+    "Removes %@ of incomplete download data for this model.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quita %@ de datos de una descarga incompleta de este modelo."
+          }
+        }
+      }
+    },
+    "Removes %@ of model data from your phone (only this model). You can download it again anytime.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quita %@ de datos del modelo de tu teléfono (solo este modelo). Puedes volver a descargarlo cuando quieras."
+          }
+        }
+      }
+    },
+    "Removes the model and downloaded voices to free storage. You can re-download anytime.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elimina el modelo y las voces descargadas para liberar almacenamiento. Puedes volver a descargarlos cuando quieras."
+          }
+        }
+      }
+    },
+    "Required for Gemini Live mode": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obligatoria para el modo Gemini Live"
+          }
+        }
+      }
+    },
+    "Required for Grok mode": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obligatoria para el modo Grok"
+          }
+        }
+      }
+    },
+    "Required for OpenAI mode": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obligatoria para el modo OpenAI"
+          }
+        }
+      }
+    },
+    "Resumed": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reanudada"
+          }
+        }
+      }
+    },
+    "Running tool...": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ejecutando herramienta..."
+          }
+        }
+      }
+    },
+    "Runs entirely on-device via Apple MLX. Requires iOS 18+ and a physical device — no API key, no cloud, works offline. Tap a downloaded model to make it active.\n\nRule of thumb: smaller = faster but forgetful; bigger = better follow-ups and memory. SmolVLM2 is the best mix of vision + conversation.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se ejecuta por completo en el dispositivo con Apple MLX. Requiere iOS 18+ y un dispositivo físico: sin clave de API, sin nube, funciona sin conexión. Toca un modelo descargado para activarlo.\n\nRegla general: más pequeño = más rápido pero con menos memoria; más grande = mejores respuestas de seguimiento y memoria. SmolVLM2 es la mejor mezcla de visión y conversación."
+          }
+        }
+      }
+    },
+    "Sampling…": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Midiendo…"
+          }
+        }
+      }
+    },
+    "Save": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar"
+          }
+        }
+      }
+    },
+    "Saved to Photos": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardado en Fotos"
+          }
+        }
+      }
+    },
+    "Say \"%@\" or tap the orb": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Di \"%@\" o toca el orbe"
+          }
+        }
+      }
+    },
+    "Say \"%@\" to activate the assistant. This protects your privacy by only listening after the wake phrase.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Di \"%@\" para activar al asistente. Esto protege tu privacidad al escuchar solo después de la frase de activación."
+          }
+        }
+      }
+    },
+    "Say \"Ok Vision\" and ask anything": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Di \"Ok Vision\" y pregunta lo que quieras"
+          }
+        }
+      }
+    },
+    "Say \"Ok Vision\" to activate. Hands-free interaction.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Di \"Ok Vision\" para activar. Interacción manos libres."
+          }
+        }
+      }
+    },
+    "Say \"Ok Vision, start taking notes\" or tap the notes button on the main screen. The phone mic hears the whole room, so put the phone on the table. The glasses mic mostly hears you, and isn't used while the glasses camera is streaming. Audio and transcription stay on the phone; Hindi and the other Indian languages download a speech model the first time (iOS 26 or later). Pick Hinglish for meetings that switch between languages. The summary is written by your AI backend: Apple Intelligence and Local (MLX) keep it on the phone. Grok, Gemini and OpenAI receive the transcript text — with an OpenAI API key that's the server set as its base URL, with ChatGPT sign-in it's OpenAI (chatgpt.com) — even if that request fails and Apple Intelligence writes the notes instead. Hermes and OpenClaw never receive it: Apple Intelligence writes their summaries, and without Apple Intelligence there's no summary (the transcript is still saved). The spoken recap uses your Speech Engine, so a cloud voice (Grok, OpenAI) receives the recap text. Apple Intelligence can't write Hindi, so it writes those notes in English.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Di \"Ok Vision, empieza a tomar notas\" o toca el botón de notas en la pantalla principal. El micrófono del teléfono capta todo el cuarto, así que pon el teléfono sobre la mesa. El micrófono de los lentes capta sobre todo tu voz y no se usa mientras la cámara de los lentes está transmitiendo. El audio y la transcripción se quedan en el teléfono; el hindi y otros idiomas de India descargan un modelo de voz la primera vez (iOS 26 o posterior). Elige Hinglish para reuniones que cambian entre idiomas. El resumen lo escribe tu motor de IA: Apple Intelligence y Local (MLX) lo mantienen en el teléfono. Grok, Gemini y OpenAI reciben el texto de la transcripción (con una clave de API de OpenAI es el servidor configurado como URL base; con inicio de sesión de ChatGPT es OpenAI, chatgpt.com), incluso si esa solicitud falla y Apple Intelligence escribe las notas en su lugar. Hermes y OpenClaw nunca la reciben: Apple Intelligence escribe sus resúmenes, y sin Apple Intelligence no hay resumen (la transcripción sí se guarda). El resumen hablado usa tu motor de voz, así que una voz en la nube (Grok, OpenAI) recibe el texto del resumen. Apple Intelligence no puede escribir en hindi, así que escribe esas notas en inglés."
+          }
+        }
+      }
+    },
+    "Say \"stop video\" to exit": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Di \"detén el video\" para salir"
+          }
+        }
+      }
+    },
+    "Search conversations": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar conversaciones"
+          }
+        }
+      }
+    },
+    "Search meetings": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar reuniones"
+          }
+        }
+      }
+    },
+    "Search with Keenable": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar con Keenable"
+          }
+        }
+      }
+    },
+    "Self-hosted push": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envío a servidor propio"
+          }
+        }
+      }
+    },
+    "Server": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Servidor"
+          }
+        }
+      }
+    },
+    "Set Up": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configurar"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes"
+          }
+        }
+      }
+    },
+    "Setup Guide": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guía de instalación"
+          }
+        }
+      }
+    },
+    "Show Transcripts": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar transcripciones"
+          }
+        }
+      }
+    },
+    "Sign Out": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerrar sesión"
+          }
+        }
+      }
+    },
+    "Sign in like the web UI. Uses the Desktop app's protocol, which can change between Hermes versions.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inicia sesión como en la interfaz web. Usa el protocolo de la app de escritorio, que puede cambiar entre versiones de Hermes."
+          }
+        }
+      }
+    },
+    "Sign in to Hermes": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Iniciar sesión en Hermes"
+          }
+        }
+      }
+    },
+    "Sign in to SuperGrok or add an xAI API key in Grok Settings to hear samples.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inicia sesión en SuperGrok o agrega una clave de API de xAI en los ajustes de Grok para escuchar muestras."
+          }
+        }
+      }
+    },
+    "Sign in with ChatGPT": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Iniciar sesión con ChatGPT"
+          }
+        }
+      }
+    },
+    "Sign in with SuperGrok": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Iniciar sesión con SuperGrok"
+          }
+        }
+      }
+    },
+    "Signed in to ChatGPT": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sesión iniciada en ChatGPT"
+          }
+        }
+      }
+    },
+    "Signed in to Hermes": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sesión iniciada en Hermes"
+          }
+        }
+      }
+    },
+    "Signed in to SuperGrok": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sesión iniciada en SuperGrok"
+          }
+        }
+      }
+    },
+    "Signs in the same way as the Codex CLI. This isn't an official OpenAI API, so it can change or stop working.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inicia sesión igual que la CLI de Codex. No es una API oficial de OpenAI, así que puede cambiar o dejar de funcionar."
+          }
+        }
+      }
+    },
+    "Signs in the same way as the Grok CLI, then uses xAI's public API with your plan.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inicia sesión igual que la CLI de Grok y luego usa la API pública de xAI con tu plan."
+          }
+        }
+      }
+    },
+    "Smart Vision": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visión inteligente"
+          }
+        }
+      }
+    },
+    "Sorry, that didn't work. %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perdón, eso no funcionó. %@"
+          }
+        }
+      }
+    },
+    "Speaking...": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hablando..."
+          }
+        }
+      }
+    },
+    "Speech Engine": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Motor de voz"
+          }
+        }
+      }
+    },
+    "Speech recognition not authorized": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reconocimiento de voz no autorizado"
+          }
+        }
+      }
+    },
+    "Speech recognition not authorized. Please enable in Settings.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reconocimiento de voz no autorizado. Actívalo en Ajustes."
+          }
+        }
+      }
+    },
+    "Start Camera Stream": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Iniciar transmisión de la cámara"
+          }
+        }
+      }
+    },
+    "Start Talking": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empieza a hablar"
+          }
+        }
+      }
+    },
+    "Start a conversation with the AI assistant to see your history here.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inicia una conversación con el asistente de IA para ver tu historial aquí."
+          }
+        }
+      }
+    },
+    "Start meeting notes": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Iniciar notas de reunión"
+          }
+        }
+      }
+    },
+    "Starting fresh.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empezamos de nuevo."
+          }
+        }
+      }
+    },
+    "Starting fresh. I couldn't reconnect to Gemini.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empezamos de nuevo. No pude reconectar con Gemini."
+          }
+        }
+      }
+    },
+    "Starting fresh. Live video has stopped because the connection could not be restored.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empezamos de nuevo. El video en vivo se detuvo porque no se pudo restablecer la conexión."
+          }
+        }
+      }
+    },
+    "Status": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estado"
+          }
+        }
+      }
+    },
+    "Stop": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detener"
+          }
+        }
+      }
+    },
+    "Stop Camera Stream": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detener transmisión de la cámara"
+          }
+        }
+      }
+    },
+    "Stop and summarise": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detener y resumir"
+          }
+        }
+      }
+    },
+    "Stop live video first, then I can take notes.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Primero detén el video en vivo y luego puedo tomar notas."
+          }
+        }
+      }
+    },
+    "Stop meeting notes": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detener notas de reunión"
+          }
+        }
+      }
+    },
+    "Stop recording": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detener grabación"
+          }
+        }
+      }
+    },
+    "Stop sample": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detener muestra"
+          }
+        }
+      }
+    },
+    "Stopped. I hadn't started listening yet. The speech model keeps downloading, so next time will start straight away.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Me detuve. Aún no había empezado a escuchar. El modelo de voz sigue descargándose, así que la próxima vez empezará de inmediato."
+          }
+        }
+      }
+    },
+    "Stored Memories": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recuerdos guardados"
+          }
+        }
+      }
+    },
+    "Streaming": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transmisión"
+          }
+        }
+      }
+    },
+    "Streaming not starting": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La transmisión no inicia"
+          }
+        }
+      }
+    },
+    "Summarise": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resumir"
+          }
+        }
+      }
+    },
+    "Summarise again": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resumir de nuevo"
+          }
+        }
+      }
+    },
+    "Summary": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resumen"
+          }
+        }
+      }
+    },
+    "Summary by": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resumen por"
+          }
+        }
+      }
+    },
+    "SuperGrok Subscription": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suscripción de SuperGrok"
+          }
+        }
+      }
+    },
+    "Supported Phrases": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frases compatibles"
+          }
+        }
+      }
+    },
+    "Supports the same hands-free commands as Local Gemma: face recognition and web search, routed on-device.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Admite los mismos comandos manos libres que Gemma local: reconocimiento de rostros y búsqueda en la web, procesados en el dispositivo."
+          }
+        }
+      }
+    },
+    "Sure — what's their name?": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claro, ¿cómo se llama?"
+          }
+        }
+      }
+    },
+    "System Default": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Predeterminada del sistema"
+          }
+        }
+      }
+    },
+    "Taking notes": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tomando notas"
+          }
+        }
+      }
+    },
+    "Taking notes. Say \"stop taking notes\" when you're done.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tomando notas. Di \"deja de tomar notas\" cuando termines."
+          }
+        }
+      }
+    },
+    "Tap to start": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca para empezar"
+          }
+        }
+      }
+    },
+    "Tavily (recommended)": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tavily (recomendado)"
+          }
+        }
+      }
+    },
+    "Tavily API Key": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clave de API de Tavily"
+          }
+        }
+      }
+    },
+    "Tavily configured — live web content enabled.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tavily configurado: contenido web en vivo activado."
+          }
+        }
+      }
+    },
+    "Tavily is a search API built for AI assistants — it returns real, current content (news, prices, scores) rather than just links, which is what lets the model actually answer live questions. The free tier covers everyday use. When set, it's the primary web-search source; DuckDuckGo stays the keyless fallback.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tavily es una API de búsqueda hecha para asistentes de IA: devuelve contenido real y actual (noticias, precios, resultados) en lugar de solo enlaces, y eso permite que el modelo responda preguntas en vivo. El plan gratuito cubre el uso diario. Cuando está configurada, es la fuente principal de búsqueda web; DuckDuckGo queda como alternativa sin clave."
+          }
+        }
+      }
+    },
+    "Technical Details": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detalles técnicos"
+          }
+        }
+      }
+    },
+    "Telemetry": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Telemetría"
+          }
+        }
+      }
+    },
+    "Test Connection": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Probar conexión"
+          }
+        }
+      }
+    },
+    "Testing...": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Probando..."
+          }
+        }
+      }
+    },
+    "Text only — camera commands use a cloud backend": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo texto — los comandos de cámara usan un motor en la nube"
+          }
+        }
+      }
+    },
+    "The API_SERVER_KEY from your server's ~/.hermes/.env.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La API_SERVER_KEY del archivo ~/.hermes/.env de tu servidor."
+          }
+        }
+      }
+    },
+    "The address of your Hermes web UI (hermes dashboard). Sign out to change it.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La dirección de tu interfaz web de Hermes (hermes dashboard). Cierra sesión para cambiarla."
+          }
+        }
+      }
+    },
+    "The first download is several GB — keep the app open and use Wi-Fi.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La primera descarga pesa varios GB: mantén la app abierta y usa Wi-Fi."
+          }
+        }
+      }
+    },
+    "The information to remember": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La información que se debe recordar"
+          }
+        }
+      }
+    },
+    "The transcript and notes are removed from this phone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La transcripción y las notas se borran de este teléfono."
+          }
+        }
+      }
+    },
+    "The wake word detection is flexible and will recognize variations like \"OK Vision\" or \"Okay Vision\".": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La detección de la palabra clave es flexible y reconoce variaciones como \"OK Vision\", \"Okey Visión\" u \"Oye Visión\"."
+          }
+        }
+      }
+    },
+    "Thermal": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Térmico"
+          }
+        }
+      }
+    },
+    "These instructions will be added to the AI assistant's system prompt. Use this to customize behavior, provide context about yourself, or set preferences.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estas instrucciones se agregarán al prompt del sistema del asistente de IA. Úsalas para personalizar su comportamiento, darle contexto sobre ti o definir preferencias."
+          }
+        }
+      }
+    },
+    "Thinking...": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pensando..."
+          }
+        }
+      }
+    },
+    "This address isn't encrypted, so signing in is turned off. Use https or a Tailscale address: Hermes' web UI login is meant for a trusted network or VPN.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta dirección no está cifrada, así que el inicio de sesión está desactivado. Usa https o una dirección de Tailscale: el acceso a la interfaz web de Hermes es para una red de confianza o una VPN."
+          }
+        }
+      }
+    },
+    "This address isn't encrypted. Your API key would cross the internet in plain text, and it gives access to Hermes' tools, including the terminal. Use https or a Tailscale address.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta dirección no está cifrada. Tu clave de API viajaría por internet en texto plano y da acceso a las herramientas de Hermes, incluida la terminal. Usa https o una dirección de Tailscale."
+          }
+        }
+      }
+    },
+    "This frees up %@ of storage. You can re-download it anytime.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esto libera %@ de almacenamiento. Puedes volver a descargarlo cuando quieras."
+          }
+        }
+      }
+    },
+    "This meeting was deleted.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta reunión se eliminó."
+          }
+        }
+      }
+    },
+    "This on-device model is text only. For camera questions, select SmolVLM2 as your local model, or switch to Gemini or OpenClaw in Settings.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este modelo en el dispositivo es solo de texto. Para preguntas con la cámara, elige SmolVLM2 como modelo local, o cambia a Gemini u OpenClaw en Ajustes."
+          }
+        }
+      }
+    },
+    "This will disconnect your glasses from OpenVision. You'll need to re-register to use them again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esto desconectará tus lentes de OpenVision. Tendrás que registrarlos de nuevo para volver a usarlos."
+          }
+        }
+      }
+    },
+    "Timings and device health only. Transcripts, replies, prompts, and tool arguments are never sent.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo tiempos y estado del dispositivo. Nunca se envían transcripciones, respuestas, prompts ni argumentos de herramientas."
+          }
+        }
+      }
+    },
+    "Transcribed on your phone. There are no speaker names, and some words may be wrong.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transcrito en tu teléfono. No hay nombres de quien habla y algunas palabras pueden estar mal."
+          }
+        }
+      }
+    },
+    "Transcript": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transcripción"
+          }
+        }
+      }
+    },
+    "Troubleshooting": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solución de problemas"
+          }
+        }
+      }
+    },
+    "Unavailable": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No disponible"
+          }
+        }
+      }
+    },
+    "Unregister": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar registro"
+          }
+        }
+      }
+    },
+    "Unregister Glasses": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar registro de los lentes"
+          }
+        }
+      }
+    },
+    "Use Glasses Mic": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usar micrófono de los lentes"
+          }
+        }
+      }
+    },
+    "Use camera controls to test glasses connectivity.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa los controles de la cámara para probar la conexión con tus lentes."
+          }
+        }
+      }
+    },
+    "Use your Plus or Pro plan. Text and photos; no live video.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa tu plan Plus o Pro. Texto y fotos; sin video en vivo."
+          }
+        }
+      }
+    },
+    "Use your SuperGrok plan. Text and photos.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa tu plan de SuperGrok. Texto y fotos."
+          }
+        }
+      }
+    },
+    "Use your machine's LAN IP or .local name — localhost would mean this phone. Run the stack from telemetry/docker-compose.yml.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa la IP de LAN de tu computadora o su nombre .local; localhost significaría este teléfono. Levanta el stack con telemetry/docker-compose.yml."
+          }
+        }
+      }
+    },
+    "Username & Password": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usuario y contraseña"
+          }
+        }
+      }
+    },
+    "Value": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valor"
+          }
+        }
+      }
+    },
+    "Version": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versión"
+          }
+        }
+      }
+    },
+    "Video Format": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Formato de video"
+          }
+        }
+      }
+    },
+    "Video Frame Rate": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotogramas de video por segundo"
+          }
+        }
+      }
+    },
+    "Video Streaming": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transmisión de video"
+          }
+        }
+      }
+    },
+    "Vision": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vision"
+          }
+        }
+      }
+    },
+    "Voice": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voz"
+          }
+        }
+      }
+    },
+    "Voice Control": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Control por voz"
+          }
+        }
+      }
+    },
+    "Wake Phrase": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frase de activación"
+          }
+        }
+      }
+    },
+    "Wake Word": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palabra clave"
+          }
+        }
+      }
+    },
+    "Wake word activation, 56+ tools, task execution": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activación por palabra clave, más de 56 herramientas, ejecución de tareas"
+          }
+        }
+      }
+    },
+    "Wake word is disabled. The app will always be listening when active (Gemini Live mode behavior).": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La palabra clave está desactivada. La app siempre estará escuchando mientras esté activa (comportamiento del modo Gemini Live)."
+          }
+        }
+      }
+    },
+    "Wake word means you control when AI listens.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La palabra clave te da el control de cuándo escucha la IA."
+          }
+        }
+      }
+    },
+    "Web Search": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Búsqueda web"
+          }
+        }
+      }
+    },
+    "Web UI Address": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dirección de la interfaz web"
+          }
+        }
+      }
+    },
+    "What can I see?": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Qué puedo ver?"
+          }
+        }
+      }
+    },
+    "When": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuándo"
+          }
+        }
+      }
+    },
+    "When on, voice input uses the glasses' Bluetooth microphone for true hands-free use, and falls back to the phone mic automatically when the glasses aren't the audio device. Uses more battery. Turn off to always use the phone mic.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si está activado, la entrada de voz usa el micrófono Bluetooth de los lentes para un uso realmente manos libres, y cambia solo al micrófono del teléfono cuando los lentes no son el dispositivo de audio. Gasta más batería. Desactívalo para usar siempre el micrófono del teléfono."
+          }
+        }
+      }
+    },
+    "When on, your search queries are sent to Keenable (keenable.ai), which logs them. Runs after Tavily and before DuckDuckGo.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si está activado, tus búsquedas se envían a Keenable (keenable.ai), que las registra. Se ejecuta después de Tavily y antes de DuckDuckGo."
+          }
+        }
+      }
+    },
+    "Words": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palabras"
+          }
+        }
+      }
+    },
+    "Writing meeting notes…": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribiendo notas de la reunión…"
+          }
+        }
+      }
+    },
+    "Writing notes…": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribiendo notas…"
+          }
+        }
+      }
+    },
+    "Writing the notes…": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribiendo las notas…"
+          }
+        }
+      }
+    },
+    "You": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tú"
+          }
+        }
+      }
+    },
+    "You can re-download it anytime.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puedes volver a descargarlo cuando quieras."
+          }
+        }
+      }
+    },
+    "You sign in on your Hermes login page with its username and password; OpenVision only keeps the tokens Hermes issues, in the Keychain. Approvals Hermes asks for are read out, and you answer yes or no. Requests for passwords or secrets are always declined.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inicias sesión en la página de acceso de Hermes con tu usuario y contraseña; OpenVision solo guarda en el llavero los tokens que emite Hermes. Las aprobaciones que pida Hermes se leen en voz alta y respondes sí o no. Las solicitudes de contraseñas o secretos siempre se rechazan."
+          }
+        }
+      }
+    },
+    "You're All Set!": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡Todo listo!"
+          }
+        }
+      }
+    },
+    "Your Gemini API key": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu clave de API de Gemini"
+          }
+        }
+      }
+    },
+    "Your Hermes API server. Add /p/<profile> for a named profile.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu servidor de API de Hermes. Agrega /p/<perfil> para un perfil con nombre."
+          }
+        }
+      }
+    },
+    "Your Hermes Agent server — its tools, memory and skills": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu servidor de Hermes Agent: sus herramientas, memoria y habilidades"
+          }
+        }
+      }
+    },
+    "Your authentication token": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu token de autenticación"
+          }
+        }
+      }
+    },
+    "Your glasses. Your AI. Your rules.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tus lentes. Tu IA. Tus reglas."
+          }
+        }
+      }
+    },
+    "Your meetings will appear here, with a summary, decisions and action items.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tus reuniones aparecerán aquí, con resumen, decisiones y pendientes."
+          }
+        }
+      }
+    },
+    "abandoned": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "abandonado"
+          }
+        }
+      }
+    },
+    "e.g. gpt-4o-mini (cheap, supports vision), gpt-4o, or any model your endpoint serves.": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "p. ej. gpt-4o-mini (económico, con visión), gpt-4o, o cualquier modelo que ofrezca tu endpoint."
+          }
+        }
+      }
+    },
+    "iOS exposes no temperature sensor or per-core clocks — thermal is a four-level state, and CPU is this app's threads summed across cores (>100% is normal).": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS no expone un sensor de temperatura ni los relojes por núcleo: lo térmico tiene cuatro niveles, y la CPU es la suma de los hilos de esta app entre todos los núcleos (más de 100% es normal)."
+          }
+        }
+      }
+    },
+    "no": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "no"
+          }
+        }
+      }
+    },
+    "no stages recorded": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sin etapas registradas"
+          }
+        }
+      }
+    },
+    "off": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "desactivada"
+          }
+        }
+      }
+    },
+    "on": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "activada"
+          }
+        }
+      }
+    },
+    "perceived": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "percibido"
+          }
+        }
+      }
+    },
+    "xAI Grok — cloud text + vision (API key or SuperGrok)": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "xAI Grok — texto y visión en la nube (clave de API o SuperGrok)"
+          }
+        }
+      }
+    },
+    "yes": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sí"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

@@ -22,18 +22,18 @@ struct DocumentSearchTool: NativeTool {
         switch (args["action"] as? String ?? "search").lowercased() {
         case "focus", "open":
             guard let query = (args["query"] as? String)?.trimmingCharacters(in: .whitespaces),
-                  !query.isEmpty else { return "Which document should I open?" }
+                  !query.isEmpty else { return "¿Qué documento quieres que abra?" }
             let docs = DocumentStore.shared.documents()
             guard !docs.isEmpty else {
-                return "No documents imported yet. Documents can be added in Settings under My Documents."
+                return "Todavía no hay documentos importados. Puedes agregarlos en Ajustes, en Mis documentos."
             }
             guard let index = DocumentChunking.bestTitleMatch(query: query, titles: docs.map(\.title)) else {
                 let names = docs.prefix(5).map(\.title).joined(separator: ", ")
-                return "I couldn't find a document matching '\(query)'. You have: \(names)."
+                return "No encontré un documento que coincida con '\(query)'. Tienes: \(names)."
             }
             let doc = docs[index]
             await MainActor.run { DocumentFocus.shared.activate(doc) }
-            return "Focused on \(doc.title). I'll check it first for your questions — say 'close the document' when you're done."
+            return "Listo, trabajamos con \(doc.title). Lo revisaré primero para tus preguntas; di 'cierra el documento' cuando termines."
 
         case "unfocus", "close":
             let title = await MainActor.run { () -> String? in
@@ -41,27 +41,27 @@ struct DocumentSearchTool: NativeTool {
                 DocumentFocus.shared.deactivate()
                 return t
             }
-            return title.map { "Closed \($0)." } ?? "No document was open."
+            return title.map { "Cerré \($0)." } ?? "No había ningún documento abierto."
 
         case "list":
             let docs = DocumentStore.shared.documents()
             guard !docs.isEmpty else {
-                return "No documents imported yet. Documents can be added in Settings under My Documents."
+                return "Todavía no hay documentos importados. Puedes agregarlos en Ajustes, en Mis documentos."
             }
-            let names = docs.prefix(10).map { "\($0.title) (\($0.chunks.count) sections)" }
-            return "\(docs.count) document\(docs.count == 1 ? "" : "s"): " + names.joined(separator: "; ")
+            let names = docs.prefix(10).map { "\($0.title) (\($0.chunks.count) secciones)" }
+            return "\(docs.count) documento\(docs.count == 1 ? "" : "s"): " + names.joined(separator: "; ")
 
         default:   // search
             guard let query = (args["query"] as? String)?.trimmingCharacters(in: .whitespaces),
                   !query.isEmpty else {
-                return "What should I look for in your documents?"
+                return "¿Qué quieres buscar en tus documentos?"
             }
             let hits = DocumentStore.shared.search(query, k: 3)
             guard !hits.isEmpty else {
                 let docs = DocumentStore.shared.documents()
                 return docs.isEmpty
-                    ? "No documents imported yet. Documents can be added in Settings under My Documents."
-                    : "Nothing in your documents matches '\(query)'."
+                    ? "Todavía no hay documentos importados. Puedes agregarlos en Ajustes, en Mis documentos."
+                    : "Nada en tus documentos coincide con '\(query)'."
             }
             // Excerpts are capped (Apple's on-device model has a 4096-token context window, and
             // three full ~900-char chunks + web-search results overflowed it — seen on device),

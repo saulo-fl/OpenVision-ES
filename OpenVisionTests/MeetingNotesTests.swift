@@ -224,7 +224,7 @@ final class MeetingNotesTests: XCTestCase {
         let s = MeetingSummary(title: "", overview: "बजट पर चर्चा हुई।", decisions: ["x"], actionItems: [])
         let recap = MeetingNotesLogic.spokenRecap(s)
         XCTAssertFalse(recap.contains("बजट"))
-        XCTAssertTrue(recap.hasPrefix("1 decision"))
+        XCTAssertTrue(recap.hasPrefix("Anoté 1 decisión"))
     }
 
     func testHindiSearchMatching() {
@@ -314,13 +314,13 @@ final class MeetingNotesTests: XCTestCase {
         let recap = MeetingNotesLogic.spokenRecap(s)
         XCTAssertTrue(recap.hasPrefix("We picked a date."))
         XCTAssertFalse(recap.contains("lunch"), "only the first sentence of the overview is spoken")
-        XCTAssertTrue(recap.contains("1 decision and 2 action items."))
-        XCTAssertTrue(recap.contains("First action item: Send the deck (Priya, Thursday)."))
+        XCTAssertTrue(recap.contains("Anoté 1 decisión y 2 tareas."))
+        XCTAssertTrue(recap.contains("Primera tarea: Send the deck (Priya, Thursday)."))
     }
 
     func testRecapWithNothingToReport() {
         let recap = MeetingNotesLogic.spokenRecap(MeetingSummary(title: "", overview: "", decisions: [], actionItems: []))
-        XCTAssertTrue(recap.hasPrefix("No decisions and no action items."))
+        XCTAssertTrue(recap.hasPrefix("No hubo decisiones ni tareas."))
     }
 
     func testClock() {
@@ -382,12 +382,12 @@ final class MeetingNotesTests: XCTestCase {
 
     func testToolSearchMiss() {
         XCTAssertEqual(MeetingsTool.answer(action: "search", query: "kubernetes", meetings: sampleMeetings()),
-                       "No meetings mention 'kubernetes'.")
+                       "Ninguna reunión menciona 'kubernetes'.")
     }
 
     func testToolActionItems() {
         let answer = MeetingsTool.answer(action: "action_items", query: "", meetings: sampleMeetings())
-        XCTAssertEqual(answer, "Open action items: Update the sheet (Ana) — from Budget review.")
+        XCTAssertEqual(answer, "Tareas pendientes: Update the sheet (Ana) — de Budget review.")
     }
 
     func testGroupByDay() {
@@ -409,6 +409,57 @@ final class MeetingNotesTests: XCTestCase {
     }
 
     func testToolWithNoMeetings() {
-        XCTAssertTrue(MeetingsTool.answer(action: "latest", query: "", meetings: []).hasPrefix("No meetings recorded yet"))
+        XCTAssertTrue(MeetingsTool.answer(action: "latest", query: "", meetings: []).hasPrefix("Todavía no hay reuniones grabadas"))
+    }
+}
+
+
+// MARK: - Spanish (es-MX) wake word and voice phrases
+
+final class SpanishVoiceTests: XCTestCase {
+
+    private func match(_ text: String, misheard: Bool = true) -> WakeWordMatcher.Match? {
+        WakeWordMatcher.firstMatch(in: text, wakeWord: "Ok Vision", includeMisheard: misheard)
+    }
+
+    func testWakeWordSpanishVariants() {
+        for heard in ["Ok Vision", "ok visión", "Okey, visión", "okay visión", "Oquei Visión", "o k vision",
+                      "O.K. Visión", "ok bisión", "o visión", "Hola Visión", "hey vision", "OK VISIÓN"] {
+            XCTAssertNotNil(match(heard), heard)
+        }
+    }
+
+    func testWakeWordNotInsideOtherWords() {
+        XCTAssertNil(match("tengo una visión clara"))
+        XCTAssertNil(match("qué hora es"))
+    }
+
+    func testWakeWordCutKeepsOriginalText() {
+        let text = "Okey, visión, ¿qué hora es?"
+        guard let m = match(text) else { return XCTFail("no match") }
+        XCTAssertEqual(WakeWordMatcher.trimCommand(String(text[m.range.upperBound...])), "qué hora es")
+        XCTAssertEqual(m.offset, 0)
+    }
+
+    func testSpanishStopWords() {
+        XCTAssertTrue(WakeWordMatcher.isStopRequest("ok visión para"))
+        XCTAssertTrue(WakeWordMatcher.isStopRequest("ok visión, detente"))
+        XCTAssertTrue(WakeWordMatcher.isStopRequest("ok vision silencio"))
+        XCTAssertTrue(WakeWordMatcher.isStopRequest("ok vision stop"))
+        XCTAssertFalse(WakeWordMatcher.isStopRequest("ok visión para qué sirve esto"))
+        XCTAssertFalse(WakeWordMatcher.isStopRequest("ok visión para el video"))
+        XCTAssertFalse(WakeWordMatcher.isStopRequest("ok visión qué hora es"))
+    }
+
+    func testSpanishMeetingCommands() {
+        XCTAssertTrue(MeetingNotesLogic.isStartCommand("Ok visión, toma notas de la reunión por favor"))
+        XCTAssertTrue(MeetingNotesLogic.isStartCommand("okey visión empieza a tomar notas"))
+        XCTAssertFalse(MeetingNotesLogic.isStartCommand("recuérdame grabar la reunión a las 3"))
+        XCTAssertTrue(MeetingNotesLogic.isNewConversationCommand("Oye visión, cambiemos de tema"))
+        XCTAssertEqual(MeetingNotesLogic.textBeforeStopCommand("hablamos del presupuesto, okey visión, para las notas"),
+                       "hablamos del presupuesto")
+        XCTAssertEqual(MeetingNotesLogic.textBeforeStopCommand("termina las notas"), "")
+        XCTAssertNil(MeetingNotesLogic.textBeforeStopCommand("hay que parar las notas viejas del archivo"))
+        XCTAssertTrue(MeetingNotesLogic.stopHint(localeID: "es_MX").contains("para las notas"))
     }
 }

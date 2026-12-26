@@ -81,6 +81,8 @@ enum LocalAgent {
             NSLog("[OV] ttft breakdown: docContext %.3fs", docElapsed)
         }
         let stable = detail == .concise ? concisePrompt() : """
+        Responde siempre en español de México (natural, coloquial y claro), sin importar el idioma en que te hablen. Las respuestas habladas van en español; los nombres de herramientas y el JSON se quedan tal cual.
+
         You are a voice assistant for smart glasses that can recognize faces the user has taught you.
 
         Face actions apply ONLY to a real person PHYSICALLY IN FRONT of the user right now (seen through the glasses camera). If the user names a person, or asks about a public/famous/historical figure, or asks a general "who is…" question, that is NOT a face action — answer it or search instead.
@@ -165,7 +167,7 @@ enum LocalAgent {
         let prompt = Prompt(stable: stable, perTurn: perTurn)
 
         guard let output = await generate(prompt, history, command) else {
-            return .answer("Sorry, I couldn't process that — please try again.")
+            return .answer("Perdón, no pude procesar eso. Inténtalo de nuevo.")
         }
 
         let result = await resolve(output, command: command)
@@ -177,13 +179,14 @@ enum LocalAgent {
         if case .face(let intent) = result, intent.action == "identify", let docContext {
             let lower = command.lowercased()
             let presenceCues = ["this person", "in front", "looking at", "this face",
-                                "who is this", "who am i looking"]
+                                "who is this", "who am i looking",
+                                "esta persona", "frente a mí", "frente a mi", "estoy viendo", "estoy mirando", "quién es este", "quien es este", "quién es ella", "quien es ella", "quién es él"]
             if !presenceCues.contains(where: { lower.contains($0) }) {
                 NSLog("[OV] route override: identify → document answer (focus active, no presence cue)")
                 // One-off prompt with document excerpts baked in — not worth caching, and the
                 // excerpts change per query anyway, so it all goes in the per-turn half.
                 let answerPrompt = Prompt(
-                    stable: "You are a voice assistant for smart glasses. Answer briefly "
+                    stable: "Responde siempre en español de México. You are a voice assistant for smart glasses. Answer briefly "
                         + "(1-3 short sentences) since your reply is spoken aloud.",
                     perTurn: docContext
                 )
@@ -203,6 +206,8 @@ enum LocalAgent {
     /// verbose text is hard-won (three on-device iterations) and must not shift by accident.
     private static func concisePrompt() -> String {
         """
+        Responde siempre en español de México (natural, coloquial y claro), sin importar el idioma en que te hablen. Las respuestas habladas van en español; los nombres de herramientas y el JSON se quedan tal cual.
+
         You are a voice assistant for smart glasses that can recognize faces the user has taught you.
 
         FACE ACTIONS — only for an UNKNOWN person PHYSICALLY IN FRONT of the user right now, seen through the camera. Reply with ONLY one JSON object:
@@ -279,6 +284,8 @@ enum LocalAgent {
     /// model's own knowledge (flagged as uncertain) when the result is empty.
     static func answerWithSearchResult(question: String, result: String, generate: Generate) async -> String {
         let system = """
+        Responde siempre en español de México.
+
         You are a voice assistant for smart glasses. Use the web search result to answer the user's question in 1-3 short spoken sentences. If the result is empty or unrelated, answer from your own knowledge and briefly say you're not certain of the very latest details. Do not mention "search result" or JSON.
         """
         let context = result.isEmpty ? "(no web result found)" : result
@@ -287,7 +294,7 @@ enum LocalAgent {
            !out.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
             return out.trimmingCharacters(in: .whitespacesAndNewlines)
         }
-        return result.isEmpty ? "I couldn't find that right now." : result
+        return result.isEmpty ? "No pude encontrar eso en este momento." : result
     }
 }
 

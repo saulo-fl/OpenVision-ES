@@ -18,12 +18,12 @@ struct PomodoroTool: NativeTool {
         let work = max(1, min(120, NativeToolSupport.int(args["work_minutes"]) ?? 25))
         let brk = max(1, min(60, NativeToolSupport.int(args["break_minutes"]) ?? 5))
         guard await NativeToolSupport.ensureNotificationAuth() else {
-            return "I couldn't start the Pomodoro because notifications are off. Enable them in Settings."
+            return "No pude iniciar el Pomodoro porque las notificaciones están apagadas. Actívalas en Ajustes."
         }
         let center = UNUserNotificationCenter.current()
-        try await center.add(Self.request(after: work * 60, title: "Focus done", body: "Take a \(brk)-minute break."))
-        try await center.add(Self.request(after: (work + brk) * 60, title: "Break over", body: "Back to focus."))
-        return "Pomodoro started: \(work) minutes focus, then a \(brk)-minute break."
+        try await center.add(Self.request(after: work * 60, title: "Enfoque terminado", body: "Toma un descanso de \(brk) minutos."))
+        try await center.add(Self.request(after: (work + brk) * 60, title: "Terminó el descanso", body: "A concentrarse otra vez."))
+        return "Pomodoro iniciado: \(work) minutos de enfoque y luego \(brk) minutos de descanso."
     }
 
     private static func request(after seconds: Int, title: String, body: String) -> UNNotificationRequest {

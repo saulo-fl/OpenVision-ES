@@ -21,7 +21,7 @@ struct ReminderTool: NativeTool {
 
     func execute(args: [String: Any]) async throws -> String {
         guard let title = (args["title"] as? String)?.trimmingCharacters(in: .whitespaces), !title.isEmpty else {
-            return "What should I remind you about?"
+            return "¿Qué quieres que te recuerde?"
         }
         let store = EKEventStore()
         let granted: Bool
@@ -30,7 +30,7 @@ struct ReminderTool: NativeTool {
         } else {
             granted = (try? await store.requestAccess(to: .reminder)) ?? false
         }
-        guard granted else { return "I need Reminders access — enable it in Settings, then ask again." }
+        guard granted else { return "Necesito acceso a Recordatorios. Actívalo en Ajustes y vuelve a pedírmelo." }
 
         let reminder = EKReminder(eventStore: store)
         reminder.title = title
@@ -42,9 +42,9 @@ struct ReminderTool: NativeTool {
             reminder.dueDateComponents = Calendar.current.dateComponents(
                 [.year, .month, .day, .hour, .minute], from: date)
             reminder.addAlarm(EKAlarm(absoluteDate: date))
-            whenStr = " for \(NativeToolSupport.friendly(date))"
+            whenStr = " \(NativeToolSupport.friendly(date))"
         }
         try store.save(reminder, commit: true)
-        return "Reminder added: \(title)\(whenStr)."
+        return "Recordatorio agregado: \(title)\(whenStr)."
     }
 }

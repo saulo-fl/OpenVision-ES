@@ -22,7 +22,7 @@ struct MeetingDetailView: View {
                 Text("This meeting was deleted.").foregroundColor(.secondary)
             }
         }
-        .navigationTitle(meeting?.title ?? "Meeting")
+        .navigationTitle(meeting?.title ?? String(localized: "Meeting"))
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
             if let meeting {
@@ -83,7 +83,7 @@ struct MeetingDetailView: View {
                     Button {
                         Task { await controller.summarize(id: m.id) }
                     } label: {
-                        Label(m.summary == nil ? "Summarise" : "Summarise again", systemImage: "sparkles")
+                        Label(m.summary == nil ? String(localized: "Summarise") : String(localized: "Summarise again"), systemImage: "sparkles")
                     }
                     .disabled(controller.summarizingID != nil)
                 }
@@ -170,11 +170,11 @@ enum MeetingExport {
     static func text(_ m: Meeting) -> String {
         var out = ["\(m.title)", "\(m.startedAt.formatted(date: .complete, time: .shortened)) · \(MeetingNotesLogic.clock(m.duration))"]
         if let s = m.summary {
-            if !s.overview.isEmpty { out += ["", "Summary", s.overview] }
-            if !s.decisions.isEmpty { out += ["", "Decisions"] + s.decisions.map { "• \($0)" } }
-            if !s.actionItems.isEmpty { out += ["", "Action items"] + s.actionItems.map { "• \($0.spoken)" } }
+            if !s.overview.isEmpty { out += ["", String(localized: "Summary"), s.overview] }
+            if !s.decisions.isEmpty { out += ["", String(localized: "Decisions")] + s.decisions.map { "• \($0)" } }
+            if !s.actionItems.isEmpty { out += ["", String(localized: "Action items")] + s.actionItems.map { "• \($0.spoken)" } }
         }
-        out += ["", "Transcript", m.timestampedTranscript]
+        out += ["", String(localized: "Transcript"), m.timestampedTranscript]
         return out.joined(separator: "\n")
     }
 }

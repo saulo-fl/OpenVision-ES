@@ -182,7 +182,7 @@ final class GeminiVisionService: ObservableObject {
                 "systemInstruction": [
                     "parts": [
                         ["text": """
-                        You are a vision sensor for a smart glasses assistant. Your ONLY job is to describe what you see in the video feed.
+                        You are a vision sensor for a smart glasses assistant. Your ONLY job is to describe what you see in the video feed. Always describe in Mexican Spanish (español de México).
 
                         When asked to describe the scene:
                         - Be concise but informative (2-3 sentences max)

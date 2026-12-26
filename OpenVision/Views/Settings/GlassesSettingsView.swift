@@ -135,7 +135,7 @@ struct GlassesSettingsView: View {
                             do {
                                 try await Wearables.shared.openDATGlassesAppUpdate()
                             } catch {
-                                glassesManager.errorMessage = "Glasses app update hand-off failed: \(error.localizedDescription)"
+                                glassesManager.errorMessage = String(localized: "Glasses app update hand-off failed: \(error.localizedDescription)")
                             }
                         }
                     } label: {
@@ -276,8 +276,8 @@ struct TroubleshootingView: View {
 }
 
 struct TroubleshootingItem: View {
-    let title: String
-    let solution: String
+    let title: LocalizedStringKey
+    let solution: LocalizedStringKey
 
     var body: some View {
         VStack(alignment: .leading, spacing: 4) {

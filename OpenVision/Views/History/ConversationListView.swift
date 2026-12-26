@@ -166,7 +166,7 @@ struct ConversationDetailView: View {
                     ConversationContext.shared.seed(from: conversation)
                     resumed = true
                 } label: {
-                    Label(resumed ? "Resumed" : "Continue", systemImage: resumed ? "checkmark.circle" : "arrow.right.circle")
+                    Label(resumed ? String(localized: "Resumed") : String(localized: "Continue"), systemImage: resumed ? "checkmark.circle" : "arrow.right.circle")
                 }
                 .disabled(resumed)
             }

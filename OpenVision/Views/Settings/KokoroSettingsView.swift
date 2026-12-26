@@ -19,7 +19,7 @@ struct KokoroSettingsView: View {
                 HStack {
                     Image(systemName: kokoro.isModelReady ? "checkmark.seal.fill" : "arrow.down.circle")
                         .foregroundStyle(kokoro.isModelReady ? .green : .orange)
-                    Text(kokoro.isModelReady ? "Model ready" : "Not downloaded")
+                    Text(kokoro.isModelReady ? String(localized: "Model ready") : String(localized: "Not downloaded"))
                         .foregroundStyle(kokoro.isModelReady ? .green : .primary)
                 }
             } header: {
@@ -39,7 +39,7 @@ struct KokoroSettingsView: View {
                     Button {
                         download()
                     } label: {
-                        Label(kokoro.isModelReady ? "Re-download Model" : "Download Model", systemImage: "arrow.down.circle")
+                        Label(kokoro.isModelReady ? String(localized: "Re-download Model") : String(localized: "Download Model"), systemImage: "arrow.down.circle")
                     }
                 }
                 if let downloadError {

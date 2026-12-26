@@ -237,6 +237,12 @@ final class HermesTests: XCTestCase {
         for yes in ["sure", "OK", "okay", "allow it", "approve", "proceed", "yep", "do it"] {
             XCTAssertTrue(HermesGatewayClient.isYes(yes), yes)
         }
+        for yes in ["sí", "Sí, adelante", "claro", "dale", "hazlo", "Aprobado", "va, continúa"] {
+            XCTAssertTrue(HermesGatewayClient.isYes(yes), yes)
+        }
+        for no in ["no", "no lo hagas", "nunca", "cancela", "detente", "sí, no espera", "qué hora es"] {
+            XCTAssertFalse(HermesGatewayClient.isYes(no), no)
+        }
         for no in ["nope", "nah", "cancel", "deny", "stop", "never", "do not run it", "not now"] {
             XCTAssertFalse(HermesGatewayClient.isYes(no), no)
         }
@@ -253,7 +259,7 @@ final class HermesTests: XCTestCase {
 
     func testPromptAsksForShortSpokenAnswersAndKeepsCustomInstructions() {
         let prompt = HermesService.systemPrompt(custom: "Call me Rafa.")
-        XCTAssertTrue(prompt.contains("1-3 short sentences"))
+        XCTAssertTrue(prompt.contains("1-3 oraciones cortas"))
         XCTAssertTrue(prompt.hasSuffix("Call me Rafa."))
         XCTAssertFalse(HermesService.systemPrompt(custom: "  ").contains("\n\n"))
     }

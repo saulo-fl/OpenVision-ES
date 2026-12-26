@@ -222,7 +222,8 @@ final class OpenAIRealtimeService: ObservableObject, LiveVideoService {
                             "interrupt_response": true
                         ],
                         "transcription": [
-                            "model": "gpt-4o-mini-transcribe"
+                            "model": "gpt-4o-mini-transcribe",
+                            "language": "es"
                         ]
                     ],
                     "output": [
@@ -240,6 +241,8 @@ final class OpenAIRealtimeService: ObservableObject, LiveVideoService {
 
     private func buildSystemPrompt() -> String {
         var prompt = """
+        Responde siempre en español de México (natural, coloquial y claro), sin importar el idioma en que te hablen. Habla únicamente en español.
+
         You are a helpful AI assistant integrated with smart glasses. You can see what the user sees through their glasses camera.
 
         Keep responses concise and conversational - the user is wearing glasses and expects quick, natural interactions.

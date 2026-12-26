@@ -181,7 +181,7 @@ struct MemoryEditorView: View {
                     }
                 }
             }
-            .navigationTitle(isNewMemory ? "New Memory" : "Edit Memory")
+            .navigationTitle(isNewMemory ? String(localized: "New Memory") : String(localized: "Edit Memory"))
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .confirmationAction) {

@@ -33,13 +33,13 @@ struct MeetingsView: View {
 
                 if finished.isEmpty {
                     Section {
-                        Text(isSearching ? "No meetings mention “\(searchText)”." : "Your meetings will appear here, with a summary, decisions and action items.")
+                        Text(isSearching ? String(localized: "No meetings mention “\(searchText)”.") : String(localized: "Your meetings will appear here, with a summary, decisions and action items."))
                             .font(.subheadline)
                             .foregroundColor(.secondary)
                     }
                 } else {
                     ForEach(MeetingsView.groupByDay(finished), id: \.title) { group in
-                        Section(group.title) {
+                        Section(LocalizedStringKey(group.title)) {
                             ForEach(group.meetings) { meeting in
                                 NavigationLink {
                                     MeetingDetailView(meetingID: meeting.id)
@@ -78,7 +78,7 @@ struct MeetingsView: View {
                         }
                     }
                 }
-                Text(controller.statusLine ?? (controller.liveLine.isEmpty ? "Listening…" : controller.liveLine))
+                Text(controller.statusLine ?? (controller.liveLine.isEmpty ? String(localized: "Listening…") : controller.liveLine))
                     .font(.subheadline)
                     .foregroundColor(.secondary)
                     .lineLimit(3)
@@ -159,7 +159,7 @@ struct MeetingsView: View {
                 Text(MeetingNotesLogic.clock(m.duration))
                 if let n = m.summary?.actionItems.count, n > 0 {
                     Text("·")
-                    Text("\(n) action item\(n == 1 ? "" : "s")")
+                    Text(n == 1 ? String(localized: "1 action item") : String(localized: "\(n) action items"))
                 }
             }
             .font(.caption)

@@ -238,6 +238,8 @@ final class GeminiLiveService: ObservableObject {
     private func buildSystemPrompt() -> String {
         let now = ISO8601DateFormatter.string(from: Date(), timeZone: .current, formatOptions: [.withInternetDateTime])
         var prompt = """
+        Responde siempre en español de México (natural, coloquial y claro), sin importar el idioma en que te hablen. Habla únicamente en español.
+
         You are a helpful AI assistant integrated with smart glasses. You can see what the user sees through their glasses camera.
 
         Keep responses concise and conversational - the user is wearing glasses and expects quick, natural interactions.

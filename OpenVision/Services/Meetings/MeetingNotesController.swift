@@ -239,9 +239,9 @@ final class MeetingNotesController: ObservableObject {
     /// Add one action item to Apple Reminders and remember that it was added.
     func addToReminders(meetingID: UUID, itemID: UUID) async -> String {
         guard let meeting = store.meeting(id: meetingID),
-              let item = meeting.summary?.actionItems.first(where: { $0.id == itemID }) else { return "That action item is gone." }
+              let item = meeting.summary?.actionItems.first(where: { $0.id == itemID }) else { return "Esa tarea ya no existe." }
         let result = await NativeToolRegistry.shared.execute(name: "create_reminder", args: ["title": item.spoken])
-        if result.hasPrefix("Reminder added") {
+        if result.hasPrefix("Recordatorio agregado") {
             // Re-read: the meeting may have been re-summarised or deleted while Reminders answered.
             // A re-summary gives every item a new id; then match the same task, owner and due date,
             // and only when exactly one item matches, so someone else's item can't be ticked.

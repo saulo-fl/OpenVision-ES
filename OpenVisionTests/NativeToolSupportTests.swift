@@ -99,11 +99,11 @@ final class NativeToolSupportTests: XCTestCase {
     // MARK: - duration formatting
 
     func testDurationFormatting() {
-        XCTAssertEqual(NativeToolSupport.duration(45), "45 seconds")
-        XCTAssertEqual(NativeToolSupport.duration(60), "1 minute")
-        XCTAssertEqual(NativeToolSupport.duration(300), "5 minutes")
-        XCTAssertEqual(NativeToolSupport.duration(90), "1 min 30 sec")
-        XCTAssertEqual(NativeToolSupport.duration(3600), "1 hour")
-        XCTAssertEqual(NativeToolSupport.duration(5400), "1 hr 30 min")
+        XCTAssertEqual(NativeToolSupport.duration(45), "45 segundos")
+        XCTAssertEqual(NativeToolSupport.duration(60), "1 minuto")
+        XCTAssertEqual(NativeToolSupport.duration(300), "5 minutos")
+        XCTAssertEqual(NativeToolSupport.duration(90), "1 min 30 s")
+        XCTAssertEqual(NativeToolSupport.duration(3600), "1 hora")
+        XCTAssertEqual(NativeToolSupport.duration(5400), "1 h 30 min")
     }
 }

@@ -57,7 +57,7 @@ struct GemmaSettingsView: View {
                         download()
                     } label: {
                         Label(
-                            selectedIsDownloaded ? "Re-download Model" : "Download \(selectedModel.displayName)",
+                            selectedIsDownloaded ? String(localized: "Re-download Model") : String(localized: "Download \(selectedModel.displayName)"),
                             systemImage: "arrow.down.circle"
                         )
                     }
@@ -87,7 +87,7 @@ struct GemmaSettingsView: View {
                         showDeleteConfirm = true
                     } label: {
                         HStack {
-                            Label(isDeleting ? "Deleting…" : "Delete \(selectedModel.displayName)", systemImage: "trash")
+                            Label(isDeleting ? String(localized: "Deleting…") : String(localized: "Delete \(selectedModel.displayName)"), systemImage: "trash")
                             Spacer()
                             Text(sizeText).font(.caption).foregroundStyle(.secondary)
                         }
@@ -95,8 +95,8 @@ struct GemmaSettingsView: View {
                     .disabled(isDeleting)
                 } footer: {
                     Text(selectedIsDownloaded
-                         ? "Removes \(sizeText) of model data from your phone (only this model). You can download it again anytime."
-                         : "Removes \(sizeText) of incomplete download data for this model.")
+                         ? String(localized: "Removes \(sizeText) of model data from your phone (only this model). You can download it again anytime.")
+                         : String(localized: "Removes \(sizeText) of incomplete download data for this model."))
                 }
             }
         }
@@ -112,8 +112,8 @@ struct GemmaSettingsView: View {
             Button("Cancel", role: .cancel) {}
         } message: {
             Text(selectedSizeBytes > 0
-                 ? "This frees up \(sizeText) of storage. You can re-download it anytime."
-                 : "You can re-download it anytime.")
+                 ? String(localized: "This frees up \(sizeText) of storage. You can re-download it anytime.")
+                 : String(localized: "You can re-download it anytime."))
         }
     }
 

@@ -13,9 +13,9 @@ struct ClipboardTool: NativeTool {
     ]
 
     func execute(args: [String: Any]) async throws -> String {
-        guard let text = args["text"] as? String, !text.isEmpty else { return "There's nothing to copy." }
+        guard let text = args["text"] as? String, !text.isEmpty else { return "No hay nada que copiar." }
         await MainActor.run { UIPasteboard.general.string = text }
         let preview = text.count > 60 ? String(text.prefix(60)) + "…" : text
-        return "Copied to clipboard: \(preview)"
+        return "Copiado al portapapeles: \(preview)"
     }
 }

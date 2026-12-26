@@ -14,6 +14,12 @@ enum MeetingNotesLogic {
         "start the meeting notes", "take notes for this meeting", "take notes of this meeting",
         "record this meeting", "record the meeting", "transcribe this meeting", "transcribe the meeting",
         "start transcribing", "meeting mode",
+        // Spanish (accents are folded away by `normalized`, so none here).
+        "toma notas de la reunion", "toma notas de esta reunion", "toma notas de la junta", "toma notas de esta junta",
+        "empieza a tomar notas", "comienza a tomar notas", "inicia las notas", "empieza las notas", "comienza las notas",
+        "inicia las notas de la reunion", "empieza las notas de la reunion", "empieza a transcribir", "comienza a transcribir",
+        "inicia la transcripcion", "graba la reunion", "graba esta reunion", "transcribe la reunion", "transcribe esta reunion",
+        "modo reunion", "modo junta", "inicia modo reunion", "activa modo reunion",
         // Hinglish. The wake-word recognizer is English, so these arrive romanized.
         "notes lena shuru karo", "notes shuru karo", "meeting notes shuru karo", "notes lena start karo",
         "notes start karo", "notes likhna shuru karo",
@@ -28,6 +34,13 @@ enum MeetingNotesLogic {
         "let's start a new chat", "start a new chat", "start new chat", "new chat",
         "let's start over", "start over",
         "clear the conversation", "clear conversation", "clear context",
+        // Spanish (accent-free; see `normalized`).
+        "cambiemos de tema", "cambia de tema", "cambiar de tema", "nuevo tema", "otro tema",
+        "empecemos una nueva conversacion", "empieza una nueva conversacion", "empieza una conversacion nueva",
+        "inicia una nueva conversacion", "nueva conversacion", "conversacion nueva", "nuevo chat", "chat nuevo",
+        "empecemos de nuevo", "empieza de nuevo", "empezar de nuevo",
+        "borra la conversacion", "limpia la conversacion", "olvida la conversacion", "reinicia la conversacion",
+        "borra el contexto", "limpia el contexto",
     ]
 
     /// Phrases that end meeting notes, heard in the meeting transcript itself.
@@ -35,6 +48,13 @@ enum MeetingNotesLogic {
         "stop taking notes", "stop the notes", "stop meeting notes", "stop the meeting notes",
         "stop note taking", "end meeting notes", "end the meeting notes", "finish taking notes",
         "stop transcribing", "stop recording the meeting", "end the meeting recording",
+        // Spanish. The stop regex is accent-sensitive, so accented spellings are listed too.
+        "para las notas", "para de tomar notas", "deja de tomar notas", "termina las notas", "termina de tomar notas",
+        "finaliza las notas", "detén las notas", "deten las notas", "detener las notas", "detén las notas de la reunión",
+        "para las notas de la reunión", "para las notas de la reunion", "termina las notas de la reunión",
+        "termina las notas de la reunion", "deja de transcribir",
+        "detén la transcripción", "deten la transcripcion", "para la transcripción", "para la transcripcion",
+        "para la grabación de la reunión", "para la grabacion de la reunion",
         // Hindi, as the Hindi recognizer writes it.
         "मीटिंग नोट्स बंद करो", "नोट्स लेना बंद करो", "नोट्स लेना बंद कर दो", "नोट्स बंद करो",
         "नोट्स बंद कर दो", "नोट बंद करो",
@@ -45,6 +65,7 @@ enum MeetingNotesLogic {
     /// What to tell the user to say to stop, for the chosen language. The Stop button always works.
     static func stopHint(localeID: String) -> String {
         let id = localeID.isEmpty ? Locale.current.identifier : localeID
+        if id.hasPrefix("es") { return "\"para las notas\" o \"termina las notas\"" }
         if id.hasPrefix("hi") { return "\"stop taking notes\" or \"नोट्स बंद करो\"" }
         if id == MeetingLanguage.mixedIndia { return "\"stop taking notes\" or \"notes band karo\"" }
         return "\"stop taking notes\""
@@ -54,6 +75,9 @@ enum MeetingNotesLogic {
     private static let commandFillers: Set<String> = [
         "ok", "okay", "hey", "vision", "please", "now", "can", "you", "could", "would", "just",
         "go", "ahead", "and", "thanks", "thank", "ji", "abhi", "yaar",
+        // Spanish wake-word spellings and politeness.
+        "okey", "oquei", "okei", "bision", "oye", "hola", "por", "favor", "porfa", "porfavor", "ahora", "puedes",
+        "podrias", "gracias", "ya", "mejor",
     ]
 
     /// A start phrase that is the whole command: every other word must be a filler (wake word,
@@ -81,7 +105,7 @@ enum MeetingNotesLogic {
     }
 
     /// Fillers allowed after a stop phrase ("stop taking notes please", "notes band karo abhi").
-    private static let trailingFillers = "please|now|thanks|thank you|ji|abhi|yaar|अभी|जी|कृपया|धन्यवाद"
+    private static let trailingFillers = "please|now|thanks|thank you|ji|abhi|yaar|por favor|porfa|ahora|gracias|ya|अभी|जी|कृपया|धन्यवाद"
 
     /// If `text` ENDS with a stop phrase (allowing a filler like "please" after it), the
     /// transcript before it, with a wake word such as "ok vision" just before it removed. nil
@@ -104,7 +128,7 @@ enum MeetingNotesLogic {
         var before = String(text[..<range.lowerBound])
         // Drop a wake word said right before the stop phrase ("..., ok vision, stop taking notes").
         let wake = try? NSRegularExpression(
-            pattern: "[\\s,.!?।]*(ok(ay)?|hey|ओके|ओकेय|हे)?[\\s,]*(vision|विज़न|विजन)[\\s,.!?।]*$",
+            pattern: "[\\s,.!?।]*(ok(ay|ey)?|oquei|okei|oye|hola|hey|ओके|ओकेय|हे)?[\\s,]*(vision|visión|bision|bisión|विज़न|विजन)[\\s,.!?।]*$",
             options: .caseInsensitive)
         if let wake {
             before = wake.stringByReplacingMatches(in: before, range: NSRange(before.startIndex..., in: before), withTemplate: "")
@@ -116,8 +140,22 @@ enum MeetingNotesLogic {
     static func normalized(_ text: String) -> String {
         let normalizedApostrophes = text.replacingOccurrences(of: "’", with: "'")
             .replacingOccurrences(of: "‘", with: "'")
-        let mapped = normalizedApostrophes.lowercased().map { $0.isLetter || $0.isNumber || $0 == "'" ? $0 : " " }
+        let mapped = foldLatinAccents(normalizedApostrophes.lowercased()).map { $0.isLetter || $0.isNumber || $0 == "'" ? $0 : " " }
         return String(mapped).split(separator: " ").joined(separator: " ")
+    }
+
+    /// Strips accents from Latin letters only ("visión" → "vision"), leaving Devanagari and other
+    /// scripts untouched (folding would strip their vowel signs).
+    private static func foldLatinAccents(_ text: String) -> String {
+        var out = ""
+        for ch in text {
+            if let first = ch.unicodeScalars.first, first.value < 0x250 {
+                out += String(ch).folding(options: .diacriticInsensitive, locale: nil)
+            } else {
+                out.append(ch)
+            }
+        }
+        return out
     }
 
     // MARK: - Formatting
@@ -283,19 +321,21 @@ enum MeetingNotesLogic {
     /// What's said aloud when the summary is ready: short, because the full notes are in the app.
     static func spokenRecap(_ s: MeetingSummary) -> String {
         var parts: [String] = []
-        // The voices speak English; a summary in Devanagari or another script would come out as
-        // noise, so it's left to the screen.
+        // The voice speaks Latin-script text; a summary in Devanagari or another script would come
+        // out as noise, so it's left to the screen.
         if !s.overview.isEmpty, isMostlyLatin(s.overview) {
             parts.append(TextChunking.sentences(s.overview).first ?? s.overview)
         }
-        func count(_ n: Int, _ word: String) -> String { "\(n == 0 ? "no" : String(n)) \(word)\(n == 1 ? "" : "s")" }
-        var tally = "\(count(s.decisions.count, "decision")) and \(count(s.actionItems.count, "action item"))."
-        tally = tally.prefix(1).uppercased() + tally.dropFirst()
-        parts.append(tally)
-        if let first = s.actionItems.first {
-            parts.append("First action item: \(first.spoken).")
+        if s.decisions.isEmpty && s.actionItems.isEmpty {
+            parts.append("No hubo decisiones ni tareas.")
+        } else {
+            let d = s.decisions.count, t = s.actionItems.count
+            parts.append("Anoté \(d) \(d == 1 ? "decisión" : "decisiones") y \(t) \(t == 1 ? "tarea" : "tareas").")
         }
-        parts.append("The full notes are in the Meetings tab.")
+        if let first = s.actionItems.first {
+            parts.append("Primera tarea: \(first.spoken).")
+        }
+        parts.append("Las notas completas están en la pestaña Reuniones.")
         return parts.joined(separator: " ")
     }
 }

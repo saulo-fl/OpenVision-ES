@@ -15,7 +15,7 @@ struct VoiceSettingsView: View {
     private var selectedVoiceName: String {
         guard let identifier = settingsManager.settings.selectedVoiceIdentifier,
               let voice = AVSpeechSynthesisVoice(identifier: identifier) else {
-            return "System Default"
+            return String(localized: "System Default")
         }
         return voice.name
     }
@@ -23,7 +23,7 @@ struct VoiceSettingsView: View {
     // MARK: - Body
 
     /// A "Voice" row that opens a voice list, styled like the Apple Voice row.
-    private func voiceRow<Destination: View>(_ title: String, value: String,
+    private func voiceRow<Destination: View>(_ title: LocalizedStringKey, value: String,
                                              @ViewBuilder destination: @escaping () -> Destination) -> some View {
         NavigationLink(destination: destination) {
             HStack {
@@ -35,13 +35,13 @@ struct VoiceSettingsView: View {
     }
 
     /// Shortcut to the credential a cloud voice uses, with its status.
-    private func accountRow<Destination: View>(_ title: String, icon: String, connected: Bool,
+    private func accountRow<Destination: View>(_ title: LocalizedStringKey, icon: String, connected: Bool,
                                                @ViewBuilder destination: @escaping () -> Destination) -> some View {
         NavigationLink(destination: destination) {
             HStack {
                 Label(title, systemImage: icon)
                 Spacer()
-                Text(connected ? "Connected" : "Set Up")
+                Text(connected ? String(localized: "Connected") : String(localized: "Set Up"))
                     .font(.caption)
                     .foregroundColor(connected ? .green : .orange)
             }
@@ -160,7 +160,7 @@ struct VoiceSettingsView: View {
                         HStack {
                             Label("Kokoro Model", systemImage: "waveform")
                             Spacer()
-                            Text(KokoroTTSService.shared.isModelReady ? "Ready" : "Download")
+                            Text(KokoroTTSService.shared.isModelReady ? String(localized: "Ready") : String(localized: "Download"))
                                 .font(.caption)
                                 .foregroundColor(KokoroTTSService.shared.isModelReady ? .green : .orange)
                         }
@@ -254,10 +254,10 @@ struct VoiceSettingsView: View {
     private var samplePhrases: [String] {
         let wake = settingsManager.settings.wakeWord
         return [
-            "\(wake), what's the weather?",
-            "\(wake), take a photo",
-            "\(wake), remind me to...",
-            "\(wake), search for..."
+            String(localized: "\(wake), what's the weather?"),
+            String(localized: "\(wake), take a photo"),
+            String(localized: "\(wake), remind me to..."),
+            String(localized: "\(wake), search for...")
         ]
     }
 }

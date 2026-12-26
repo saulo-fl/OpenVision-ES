@@ -77,7 +77,7 @@ final class NativeToolRegistry {
     /// Run a tool by name. Never throws — returns a spoken-friendly error string so the model can
     /// tell the user gracefully.
     func execute(name: String, args: [String: Any]) async -> String {
-        guard let tool = tools[name] else { return "I don't have a tool called \(name)." }
+        guard let tool = tools[name] else { return "No tengo una herramienta llamada \(name)." }
         var args = args
         // Time sanity chokepoint (all backends pass through here): if the triggering utterance was
         // clearly relative ("in 15 minutes", "15 minutes from now"), trust the transcript over the
@@ -97,7 +97,7 @@ final class NativeToolRegistry {
             return result
         } catch {
             NSLog("[NativeTool] ✘ %@ failed: %@", name, "\(error)")
-            return "That didn't work: \(error.localizedDescription)"
+            return "Eso no funcionó: \(error.localizedDescription)"
         }
     }
 }

@@ -14,7 +14,7 @@ struct AppleIntelligenceSettingsView: View {
                 HStack {
                     Image(systemName: status == nil ? "checkmark.seal.fill" : "exclamationmark.triangle.fill")
                         .foregroundStyle(status == nil ? .green : .orange)
-                    Text(status == nil ? "Ready" : "Unavailable")
+                    Text(status == nil ? String(localized: "Ready") : String(localized: "Unavailable"))
                         .foregroundStyle(status == nil ? .green : .orange)
                 }
                 if let status {

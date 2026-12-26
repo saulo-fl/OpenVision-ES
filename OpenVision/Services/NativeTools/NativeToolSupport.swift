@@ -88,13 +88,13 @@ enum NativeToolSupport {
         }
     }
 
-    /// Human duration, e.g. "10 minutes", "1 hr 30 min".
+    /// Human duration, e.g. "10 minutos", "1 h 30 min".
     static func duration(_ seconds: Int) -> String {
-        if seconds < 60 { return "\(seconds) second\(seconds == 1 ? "" : "s")" }
+        if seconds < 60 { return "\(seconds) segundo\(seconds == 1 ? "" : "s")" }
         let m = seconds / 60, s = seconds % 60
-        if m < 60 { return s == 0 ? "\(m) minute\(m == 1 ? "" : "s")" : "\(m) min \(s) sec" }
+        if m < 60 { return s == 0 ? "\(m) minuto\(m == 1 ? "" : "s")" : "\(m) min \(s) s" }
         let h = m / 60, rm = m % 60
-        return rm == 0 ? "\(h) hour\(h == 1 ? "" : "s")" : "\(h) hr \(rm) min"
+        return rm == 0 ? "\(h) hora\(h == 1 ? "" : "s")" : "\(h) h \(rm) min"
     }
 
     /// Parse an ISO-8601 timestamp the model provides for a due/start time.
@@ -156,11 +156,12 @@ enum NativeToolSupport {
     /// Friendly spoken date/time, e.g. "today at 5:00 PM", "Fri at 9:00 AM".
     static func friendly(_ date: Date) -> String {
         let cal = Calendar.current
-        let time = DateFormatter(); time.dateFormat = "h:mm a"
+        let es = Locale(identifier: Constants.Voice.speechLocale.replacingOccurrences(of: "-", with: "_"))
+        let time = DateFormatter(); time.locale = es; time.dateFormat = "h:mm a"
         let t = time.string(from: date)
-        if cal.isDateInToday(date) { return "today at \(t)" }
-        if cal.isDateInTomorrow(date) { return "tomorrow at \(t)" }
-        let day = DateFormatter(); day.dateFormat = "EEE MMM d"
-        return "\(day.string(from: date)) at \(t)"
+        if cal.isDateInToday(date) { return "hoy a las \(t)" }
+        if cal.isDateInTomorrow(date) { return "mañana a las \(t)" }
+        let day = DateFormatter(); day.locale = es; day.dateFormat = "EEEE d 'de' MMMM"
+        return "el \(day.string(from: date)) a las \(t)"
     }
 }

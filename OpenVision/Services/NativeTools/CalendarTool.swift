@@ -30,19 +30,19 @@ struct CalendarTool: NativeTool {
         } else {
             granted = (try? await store.requestAccess(to: .event)) ?? false
         }
-        guard granted else { return "I need Calendar access — enable it in Settings, then ask again." }
+        guard granted else { return "Necesito acceso al Calendario. Actívalo en Ajustes y vuelve a pedírmelo." }
 
         if action == "add" {
             guard let title = (args["title"] as? String)?.trimmingCharacters(in: .whitespaces), !title.isEmpty else {
-                return "What should I call the event?"
+                return "¿Cómo quieres llamar al evento?"
             }
             // The tool resolves the time (clock time / relative / ISO) so the model never does date math.
             guard let start = NativeToolSupport.resolveDate(from: args) else {
-                return "When should the event start?"
+                return "¿A qué hora empieza el evento?"
             }
             NSLog("[Calendar] add event at %@", "\(start)")
             guard let calendar = store.defaultCalendarForNewEvents else {
-                return "I couldn't find a default calendar to add to. Check that a writable calendar is set in the Calendar app."
+                return "No encontré un calendario predeterminado donde agregarlo. Revisa que haya un calendario editable en la app Calendario."
             }
             let minutes = NativeToolSupport.int(args["duration_minutes"]) ?? 30
             let event = EKEvent(eventStore: store)
@@ -52,7 +52,7 @@ struct CalendarTool: NativeTool {
             event.calendar = calendar
             try store.save(event, span: .thisEvent)
             NSLog("[Calendar] saved event at %@ to calendar '%@'", "\(start)", calendar.title)
-            return "Added \"\(title)\" \(NativeToolSupport.friendly(start)) to \(calendar.title)."
+            return "Agregué \"\(title)\" \(NativeToolSupport.friendly(start)) a \(calendar.title)."
         }
 
         // Read: today or upcoming.
@@ -64,10 +64,10 @@ struct CalendarTool: NativeTool {
         let predicate = store.predicateForEvents(withStart: now, end: end, calendars: nil)
         let events = store.events(matching: predicate).sorted { $0.startDate < $1.startDate }
         guard !events.isEmpty else {
-            return action == "upcoming" ? "Nothing on your calendar this week." : "Nothing left on your calendar today."
+            return action == "upcoming" ? "No tienes nada en tu calendario esta semana." : "Ya no tienes nada en tu calendario hoy."
         }
-        let list = events.prefix(5).map { "\($0.title ?? "event") \(NativeToolSupport.friendly($0.startDate))" }
+        let list = events.prefix(5).map { "\($0.title ?? "evento") \(NativeToolSupport.friendly($0.startDate))" }
             .joined(separator: "; ")
-        return "\(events.count) event\(events.count == 1 ? "" : "s"): \(list)."
+        return "\(events.count) evento\(events.count == 1 ? "" : "s"): \(list)."
     }
 }

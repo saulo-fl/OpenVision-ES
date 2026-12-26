@@ -88,13 +88,13 @@ enum HermesGatewayError: LocalizedError, Equatable {
 
     var errorDescription: String? {
         switch self {
-        case .notSignedIn: return "Sign in to your Hermes web UI in Settings → Hermes."
-        case .connectFailed(let detail): return "Couldn't connect to Hermes: \(detail)"
-        case .rpc(_, let message): return "Hermes error: \(message)"
-        case .turnFailed(let message): return "Hermes couldn't answer: \(message)"
-        case .disconnected: return "The connection to Hermes dropped. Try again."
-        case .timedOut: return "Hermes took too long to answer."
-        case .busy: return "Hermes is still working on your last request."
+        case .notSignedIn: return "Inicia sesión en la interfaz web de Hermes en Ajustes → Hermes."
+        case .connectFailed(let detail): return "No pude conectarme a Hermes: \(detail)"
+        case .rpc(_, let message): return "Error de Hermes: \(message)"
+        case .turnFailed(let message): return "Hermes no pudo responder: \(message)"
+        case .disconnected: return "Se perdió la conexión con Hermes. Inténtalo de nuevo."
+        case .timedOut: return "Hermes tardó demasiado en responder."
+        case .busy: return "Hermes sigue trabajando en tu última petición."
         }
     }
 }
@@ -266,7 +266,7 @@ final class HermesGatewayClient {
             return rest.isEmpty ? nil : rest
         }
         let words = trimmed.split(separator: " ", omittingEmptySubsequences: true)
-        guard words.count >= 2, words[0].lowercased().trimmingCharacters(in: .punctuationCharacters) == "slash" else { return nil }
+        guard words.count >= 2, ["slash", "barra", "diagonal"].contains(words[0].lowercased().trimmingCharacters(in: .punctuationCharacters)) else { return nil }
         return words.dropFirst().joined(separator: " ")
     }
 
@@ -336,18 +336,18 @@ final class HermesGatewayClient {
 
         if match.command == "/new" {
             guard await startNewConversation() else {
-                return "A new chat reset is already in progress."
+                return "Ya se está iniciando un chat nuevo."
             }
-            return "Started a new chat."
+            return "Empecé un chat nuevo."
         }
 
         if Self.confirmedCommands.contains(match.command) {
             // These change or throw away state (or approvals): one misheard utterance mustn't.
             let spokenName = match.command.dropFirst()
-            guard let askUser else { return "Run /\(spokenName) from Hermes itself." }
-            let reply = await askUser("Run \(spokenName) on Hermes? Say yes or no.")
+            guard let askUser else { return "Ejecuta /\(spokenName) desde Hermes." }
+            let reply = await askUser("¿Ejecuto \(spokenName) en Hermes? Di sí o no.")
             guard isCurrent(generation) else { throw CancellationError() }
-            guard Self.isYes(reply) else { return "Okay, I didn't run \(spokenName)." }
+            guard Self.isYes(reply) else { return "Está bien, no ejecuté \(spokenName)." }
         }
 
         let session = try await ensureSession(generation: generation)
@@ -894,8 +894,8 @@ final class HermesGatewayClient {
         let choices = params["choices"] as? [String] ?? ["once", "deny"]
         guard choices.contains("once"), let askUser else { return "deny" }
         let what = (params["description"] as? String).flatMap { $0.isEmpty ? nil : $0 }
-            ?? (params["command"] as? String).map { "run \($0)" } ?? "use a tool"
-        let reply = await askUser("Hermes wants to \(what). Should it go ahead? Say yes or no.")
+            ?? (params["command"] as? String).map { "ejecutar \($0)" } ?? "usar una herramienta"
+        let reply = await askUser("Hermes quiere \(what). ¿Lo dejo continuar? Di sí o no.")
         return Self.isYes(reply) ? "once" : "deny"
     }
 
@@ -905,8 +905,8 @@ final class HermesGatewayClient {
         var answers: [String: String] = [:]
         for question in questions {
             guard let qid = question["qid"] as? String, let text = question["question"] as? String else { continue }
-            let options = (question["choices"] as? [String]).map { " Options: " + $0.joined(separator: ", ") + "." } ?? ""
-            guard let reply = await askUser("Hermes asks: \(text)\(options)") else { return nil }
+            let options = (question["choices"] as? [String]).map { " Opciones: " + $0.joined(separator: ", ") + "." } ?? ""
+            guard let reply = await askUser("Hermes pregunta: \(text)\(options)") else { return nil }
             answers[qid] = reply
         }
         return answers
@@ -917,10 +917,13 @@ final class HermesGatewayClient {
     nonisolated static func isYes(_ reply: String?) -> Bool {
         guard let reply else { return false }
         let lower = reply.lowercased().replacingOccurrences(of: "\u{2019}", with: "'")
+            .folding(options: .diacriticInsensitive, locale: nil)   // "sí" → "si"
         let words = lower.components(separatedBy: CharacterSet.letters.inverted).filter { !$0.isEmpty }
-        let no: Set<String> = ["no", "nope", "nah", "dont", "deny", "stop", "cancel", "not", "never"]
+        let no: Set<String> = ["no", "nope", "nah", "dont", "deny", "stop", "cancel", "not", "never",
+                          "nunca", "jamas", "cancela", "cancelar", "detente", "deten", "alto", "niega", "rechaza", "tampoco"]
         if words.contains(where: no.contains) || lower.contains("don't") || lower.contains("do not") { return false }
-        let yes: Set<String> = ["yes", "yeah", "yep", "sure", "ok", "okay", "allow", "approve", "approved", "proceed"]
-        return words.contains(where: yes.contains) || lower.contains("go ahead") || lower.contains("do it")
+        let yes: Set<String> = ["yes", "yeah", "yep", "sure", "ok", "okay", "allow", "approve", "approved", "proceed",
+                          "si", "claro", "dale", "adelante", "hazlo", "permite", "permitido", "aprueba", "aprobado", "procede", "continua", "simon", "sale", "afirmativo"]
+        return words.contains(where: yes.contains) || lower.contains("go ahead") || lower.contains("do it") || lower.contains("por favor continua")
     }
 }

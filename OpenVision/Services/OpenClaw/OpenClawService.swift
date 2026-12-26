@@ -379,7 +379,7 @@ final class OpenClawService: ObservableObject {
             ],
             "caps": [String](), // Empty array like xmeta
             "auth": ["token": authToken],
-            "locale": "en-US",
+            "locale": Constants.Voice.speechLocale,
             "userAgent": "OpenVision/1.0.0"
         ]
 
@@ -774,7 +774,7 @@ final class OpenClawService: ObservableObject {
                 let errorMsg = payload["errorMessage"]?.stringValue ?? "Unknown error"
                 print("[OpenClaw] Chat error: \(errorMsg)")
                 lastError = errorMsg
-                onAgentMessage?("Sorry, there was an error: \(errorMsg)")
+                onAgentMessage?("Perdón, hubo un error: \(errorMsg)")
                 if let runId = payload["runId"]?.stringValue { invalidateRun(runId) }
                 accumulatedResponse = ""
 

@@ -7,7 +7,7 @@ import SwiftUI
 struct NeuralVoiceListView: View {
     /// The engine whose voices these are — decides whether samples can play and what's missing.
     let engine: TTSEngineType
-    let title: String
+    let title: LocalizedStringKey
     @Binding var selection: String
     /// Voices known up front (Kokoro, OpenAI); Grok's come from `loadVoices`.
     var voices: [CloudVoice] = []
@@ -46,7 +46,7 @@ struct NeuralVoiceListView: View {
                 loaded = try await loadVoices()
                 loadError = nil
             } catch {
-                loadError = "Couldn't load the voice list: \(error.localizedDescription)"
+                loadError = String(localized: "Couldn't load the voice list: \(error.localizedDescription)")
             }
         }
         .onChange(of: isAnySpeaking) { _, speaking in
@@ -69,9 +69,9 @@ struct NeuralVoiceListView: View {
 
     private var setupHint: String {
         switch engine {
-        case .kokoro: return "Download the Kokoro model to hear samples."
-        case .grok: return "Sign in to SuperGrok or add an xAI API key in Grok Settings to hear samples."
-        case .openAI: return "Add an OpenAI API key (with credits) in OpenAI Settings to hear samples. A ChatGPT subscription doesn't cover speech."
+        case .kokoro: return String(localized: "Download the Kokoro model to hear samples.")
+        case .grok: return String(localized: "Sign in to SuperGrok or add an xAI API key in Grok Settings to hear samples.")
+        case .openAI: return String(localized: "Add an OpenAI API key (with credits) in OpenAI Settings to hear samples. A ChatGPT subscription doesn't cover speech.")
         case .appleSystem: return ""
         }
     }
@@ -123,7 +123,7 @@ struct NeuralVoiceListView: View {
                 .buttonStyle(.plain)
                 .disabled(!canPreview)
                 .opacity(canPreview ? 1 : 0.35)
-                .accessibilityLabel(previewingId == voice.id ? "Stop sample" : "Play sample of \(voice.name)")
+                .accessibilityLabel(previewingId == voice.id ? String(localized: "Stop sample") : String(localized: "Play sample of \(voice.name)"))
 
                 if selection == voice.id {
                     Image(systemName: "checkmark")

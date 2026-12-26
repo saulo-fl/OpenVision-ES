@@ -41,12 +41,12 @@ final class FaceRecognitionService: ObservableObject {
 
     func rememberFace(name: String, from image: UIImage) async -> String {
         let cleanName = name.trimmingCharacters(in: .whitespacesAndNewlines)
-        guard !cleanName.isEmpty else { return "What name should I save them under?" }
-        guard let cgImage = image.cgImage else { return "I couldn't get a clear picture — try again." }
+        guard !cleanName.isEmpty else { return "¿Con qué nombre la guardo?" }
+        guard let cgImage = image.cgImage else { return "No pude obtener una imagen clara. Inténtalo de nuevo." }
 
         let prints = await Self.facePrintData(in: cgImage)
         guard let printData = prints.first else {
-            return "I don't see a face clearly. Have them look toward you and try again."
+            return "No veo bien una cara. Pídele que te mire de frente e inténtalo de nuevo."
         }
 
         if let idx = knownFaces.firstIndex(where: { $0.name.lowercased() == cleanName.lowercased() }) {
@@ -55,17 +55,17 @@ final class FaceRecognitionService: ObservableObject {
             knownFaces.append(KnownFace(name: cleanName, printData: printData, lastSeen: Date()))
         }
         save()
-        return "Got it — I'll remember \(cleanName)."
+        return "Listo, recordaré a \(cleanName)."
     }
 
     func identify(in image: UIImage) async -> String {
         guard !knownFaces.isEmpty else {
-            return "I don't know anyone yet. Say “remember this person as …” to teach me a face."
+            return "Todavía no conozco a nadie. Di “recuerda a esta persona como …” para enseñarme una cara."
         }
-        guard let cgImage = image.cgImage else { return "I couldn't get a clear picture — try again." }
+        guard let cgImage = image.cgImage else { return "No pude obtener una imagen clara. Inténtalo de nuevo." }
 
         let prints = await Self.facePrintData(in: cgImage)
-        guard !prints.isEmpty else { return "I don't see anyone right now." }
+        guard !prints.isEmpty else { return "No veo a nadie en este momento." }
 
         let known = knownFaces.map { (name: $0.name, data: $0.printData) }
         var names: [String] = []
@@ -78,9 +78,9 @@ final class FaceRecognitionService: ObservableObject {
         save()
 
         switch names.count {
-        case 0: return "I see a face, but I don't recognise them."
-        case 1: return "That's \(names[0])."
-        default: return "I recognise \(names.joined(separator: ", "))."
+        case 0: return "Veo una cara, pero no la reconozco."
+        case 1: return "Es \(names[0])."
+        default: return "Reconozco a \(names.joined(separator: ", "))."
         }
     }
 
@@ -89,13 +89,13 @@ final class FaceRecognitionService: ObservableObject {
         let before = knownFaces.count
         knownFaces.removeAll { $0.name.lowercased() == target }
         save()
-        return knownFaces.count < before ? "Okay, I've forgotten \(name)." : "I don't have anyone named \(name)."
+        return knownFaces.count < before ? "Listo, olvidé a \(name)." : "No tengo a nadie llamado \(name)."
     }
 
     func listKnownFaces() -> String {
-        guard !knownFaces.isEmpty else { return "I don't know anyone yet." }
+        guard !knownFaces.isEmpty else { return "Todavía no conozco a nadie." }
         let names = knownFaces.map { $0.name }
-        return names.count == 1 ? "I know \(names[0])." : "I know \(names.count) people: \(names.joined(separator: ", "))."
+        return names.count == 1 ? "Conozco a \(names[0])." : "Conozco a \(names.count) personas: \(names.joined(separator: ", "))."
     }
 
     // MARK: - Vision (off the main thread; returns Sendable Data)

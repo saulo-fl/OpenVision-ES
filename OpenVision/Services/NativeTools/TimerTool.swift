@@ -17,19 +17,19 @@ struct TimerTool: NativeTool {
 
     func execute(args: [String: Any]) async throws -> String {
         let seconds = NativeToolSupport.int(args["seconds"]) ?? 0
-        guard seconds > 0, seconds <= 86400 else { return "A timer needs a duration between 1 second and 24 hours." }
+        guard seconds > 0, seconds <= 86400 else { return "El temporizador necesita una duración de entre 1 segundo y 24 horas." }
         let label = args["label"] as? String
         guard await NativeToolSupport.ensureNotificationAuth() else {
-            return "Timer noted, but notifications are off, so I can't alert you. Enable them in Settings."
+            return "Anoté el temporizador, pero las notificaciones están apagadas y no podré avisarte. Actívalas en Ajustes."
         }
         let content = UNMutableNotificationContent()
-        content.title = label.map { "\($0.capitalized) timer" } ?? "Timer"
-        content.body = label != nil ? "Time's up — your \(label!) timer is done! ⏰" : "Time's up! Your \(NativeToolSupport.duration(seconds)) timer is done. ⏰"
+        content.title = label.map { "Temporizador: \($0.capitalized)" } ?? "Temporizador"
+        content.body = label != nil ? "¡Se acabó el tiempo! Terminó tu temporizador de \(label!). ⏰" : "¡Se acabó el tiempo! Terminó tu temporizador de \(NativeToolSupport.duration(seconds)). ⏰"
         content.sound = .default
         let trigger = UNTimeIntervalNotificationTrigger(timeInterval: TimeInterval(seconds), repeats: false)
         try await UNUserNotificationCenter.current().add(
             UNNotificationRequest(identifier: "timer-\(UUID().uuidString)", content: content, trigger: trigger))
         let d = NativeToolSupport.duration(seconds)
-        return label.map { "Timer set: \($0) for \(d)." } ?? "Timer set for \(d)."
+        return label.map { "Temporizador de \($0) listo por \(d)." } ?? "Temporizador listo por \(d)."
     }
 }

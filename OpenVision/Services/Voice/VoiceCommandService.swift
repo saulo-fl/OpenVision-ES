@@ -5,6 +5,136 @@ import Foundation
 import Speech
 import AVFoundation
 
+// MARK: - Wake-word matching
+
+/// Case-, accent- and punctuation-insensitive matching for the wake word and spoken stop phrases.
+/// The recognizer is es-MX, so "Ok Vision" can come back as "ok visión", "okey, visión", "o k vision"…
+/// Text is folded (lowercase, no accents, punctuation → single space) character by character, keeping
+/// a map back to the ORIGINAL string so the wake word can be cut out of the original transcript.
+enum WakeWordMatcher {
+    struct FoldedText {
+        var chars: [Character] = []
+        var starts: [String.Index] = []
+        var ends: [String.Index] = []
+        var string: String { String(chars) }
+    }
+
+    struct Match {
+        /// Range of the wake word in the ORIGINAL text.
+        let range: Range<String.Index>
+        /// Characters of (folded) speech before the wake word.
+        let offset: Int
+    }
+
+    static func fold(_ s: String) -> FoldedText {
+        var out = FoldedText()
+        var i = s.startIndex
+        while i < s.endIndex {
+            let next = s.index(after: i)
+            let ch = s[i]
+            if ch.isLetter || ch.isNumber {
+                let f = String(ch).folding(options: [.diacriticInsensitive, .caseInsensitive], locale: nil)
+                for c in f {
+                    out.chars.append(c)
+                    out.starts.append(i)
+                    out.ends.append(next)
+                }
+            } else if let last = out.chars.last {
+                if last == " " {
+                    out.ends[out.ends.count - 1] = next
+                } else {
+                    out.chars.append(" ")
+                    out.starts.append(i)
+                    out.ends.append(next)
+                }
+            }
+            i = next
+        }
+        return out
+    }
+
+    /// Accent-free, lowercase spellings of "Ok Vision" an es-MX (or en) recognizer may produce.
+    static let coreVariants: [String] = {
+        let prefixes = ["ok", "okay", "okey", "okei", "okai", "oquei", "o k", "o", "oye", "hola", "hey", "hi"]
+        let suffixes = ["vision", "bision", "vizion"]
+        return prefixes.flatMap { p in suffixes.map { "\(p) \($0)" } }
+    }()
+
+    /// Common mis-hearings (kept from the English version).
+    static let misheardVariants = ["a vision", "heavy vision", "have vision", "obey vision", "oak vision"]
+
+    static func variants(wakeWord: String, includeMisheard: Bool) -> [String] {
+        var list: [String] = []
+        let custom = fold(wakeWord).string.trimmingCharacters(in: .whitespaces)
+        if !custom.isEmpty { list.append(custom) }
+        list += coreVariants
+        if includeMisheard { list += misheardVariants }
+        return list
+    }
+
+    /// First occurrence of `needle` in `hay` that starts and ends on a word boundary: (start, end exclusive).
+    private static func find(_ needle: [Character], in hay: [Character]) -> (Int, Int)? {
+        guard !needle.isEmpty, hay.count >= needle.count else { return nil }
+        for i in 0...(hay.count - needle.count) {
+            if i > 0 && hay[i - 1] != " " { continue }
+            let e = i + needle.count
+            if e < hay.count && hay[e] != " " { continue }
+            if Array(hay[i..<e]) == needle { return (i, e) }
+        }
+        return nil
+    }
+
+    /// Earliest wake-word occurrence (longest wins on a tie), as a range in the original text.
+    static func firstMatch(in text: String, wakeWord: String, includeMisheard: Bool) -> Match? {
+        let folded = fold(text)
+        var best: (Int, Int)?
+        for v in variants(wakeWord: wakeWord, includeMisheard: includeMisheard) {
+            guard let m = find(Array(fold(v).chars), in: folded.chars) else { continue }
+            if let b = best {
+                if m.0 < b.0 || (m.0 == b.0 && m.1 > b.1) { best = m }
+            } else {
+                best = m
+            }
+        }
+        guard let b = best else { return nil }
+        return Match(range: folded.starts[b.0]..<folded.ends[b.1 - 1], offset: b.0)
+    }
+
+    /// True when any of `phrases` (accent-free, lowercase) appears in `text` as whole words.
+    static func containsPhrase(_ text: String, _ phrases: [String]) -> Bool {
+        let hay = fold(text).chars
+        return phrases.contains { find(Array(fold($0).chars), in: hay) != nil }
+    }
+
+    /// Words that mean "stop" in any context (English + Spanish).
+    static let stopWords = ["stop", "be quiet", "shut up", "silence", "quiet", "enough", "cancel",
+                            "detente", "deten", "basta", "ya basta", "callate", "calla", "silencio",
+                            "cancela", "cancelar", "suficiente", "ya es suficiente"]
+    /// Spanish words that are only a stop when they END the sentence ("ok vision, para" but not
+    /// "ok vision, para que sirve esto").
+    static let stopWordsAtEnd = ["para", "alto"]
+    /// Live-video commands ("para el video") are handled elsewhere, so they never count as a stop.
+    static let videoWords = ["video", "videos", "stream", "streaming", "transmision", "en vivo"]
+
+    static func isStopRequest(_ text: String) -> Bool {
+        if containsPhrase(text, videoWords) { return false }
+        if containsPhrase(text, stopWords) { return true }
+        var tokens = fold(text).string.split(separator: " ").map(String.init)
+        let tail: Set<String> = ["favor", "porfa", "porfavor", "ya", "gracias"]
+        while let l = tokens.last, tail.contains(l) {
+            tokens.removeLast()
+            if l == "favor", tokens.last == "por" { tokens.removeLast() }
+        }
+        if let last = tokens.last { return stopWordsAtEnd.contains(last) }
+        return false
+    }
+
+    /// Trims spaces and leading/trailing punctuation left over after cutting out the wake word.
+    static func trimCommand(_ s: String) -> String {
+        s.trimmingCharacters(in: CharacterSet.whitespacesAndNewlines.union(CharacterSet(charactersIn: ",.;:!¡?¿")))
+    }
+}
+
 /// Voice command service with wake word detection
 ///
 /// Features:
@@ -84,7 +214,7 @@ final class VoiceCommandService: ObservableObject {
 
     // MARK: - Speech Recognition
 
-    private let speechRecognizer = SFSpeechRecognizer(locale: Locale(identifier: "en-US"))
+    private let speechRecognizer = SFSpeechRecognizer(locale: Locale(identifier: Constants.Voice.speechLocale))
     private var recognitionRequest: SFSpeechAudioBufferRecognitionRequest?
     private var recognitionTask: SFSpeechRecognitionTask?
 
@@ -310,7 +440,7 @@ final class VoiceCommandService: ObservableObject {
     private func configureRecognitionRequest(_ request: SFSpeechAudioBufferRecognitionRequest) {
         request.shouldReportPartialResults = true
         request.taskHint = .search
-        var phrases = ["Ok Vision", "Okay Vision", "Hey Vision", "Vision"]
+        var phrases = ["Ok Vision", "Okay Vision", "Okey Vision", "Ok Visión", "Okey Visión", "Oye Vision", "Hey Vision", "Vision", "Visión"]
         if !wakeWord.isEmpty { phrases.insert(wakeWord, at: 0) }
         request.contextualStrings = phrases
     }
@@ -558,11 +688,8 @@ final class VoiceCommandService: ObservableObject {
         case .listening, .conversationMode:
             // Strip wake word from transcription (like xmeta does)
             var command = transcription
-            for ww in [wakeWord.lowercased(), "ok vision", "okay vision", "hey vision", "hi vision"] {
-                if let range = command.lowercased().range(of: ww) {
-                    command = String(command[range.upperBound...]).trimmingCharacters(in: .whitespaces)
-                    break
-                }
+            if let m = WakeWordMatcher.firstMatch(in: command, wakeWord: wakeWord, includeMisheard: false) {
+                command = WakeWordMatcher.trimCommand(String(command[m.range.upperBound...]))
             }
             currentTranscription = command
 
@@ -653,10 +780,9 @@ final class VoiceCommandService: ObservableObject {
     /// live-video command handled elsewhere.
     private func isStopPhrase(_ text: String) -> Bool {
         guard detectWakeWord(in: text, bypassCooldown: true) else { return false }
-        let lower = text.lowercased()
-        if lower.contains("video") || lower.contains("stream") { return false }
-        let stopWords = ["stop", "be quiet", "shut up", "silence", "quiet", "enough", "cancel"]
-        return stopWords.contains { lower.contains($0) }
+        // English + Spanish stop words ("para", "detente", "silencio", "cancela"…), accent-insensitive;
+        // video/stream phrases ("para el video") are excluded inside the matcher.
+        return WakeWordMatcher.isStopRequest(text)
     }
 
     /// True when a wake-word variation sits at (or very near) the START of the transcript — i.e. a
@@ -664,19 +790,10 @@ final class VoiceCommandService: ObservableObject {
     /// transcription can incidentally contain a "…vision…" buried mid-sentence; requiring the wake
     /// word up front rejects those phantoms while still catching a real interrupt.
     private func wakeWordAtStart(_ text: String) -> Bool {
-        let lower = text.lowercased()
-        let variations = [
-            wakeWord.lowercased(),
-            "ok vision", "okay vision", "o.k. vision", "o k vision",
-            "hey vision", "hi vision",
-            "a vision", "heavy vision", "have vision", "obey vision", "oak vision"
-        ]
-        for v in variations {
-            if let r = lower.range(of: v) {
-                // Characters of speech before the wake word. A little leeway ("uh, ok vision")
-                // is fine; a whole sentence in front of it means it's echo, not a barge-in.
-                if lower.distance(from: lower.startIndex, to: r.lowerBound) <= 12 { return true }
-            }
+        // Characters of speech before the wake word. A little leeway ("uh, ok vision")
+        // is fine; a whole sentence in front of it means it's echo, not a barge-in.
+        if let m = WakeWordMatcher.firstMatch(in: text, wakeWord: wakeWord, includeMisheard: true) {
+            return m.offset <= 12
         }
         return false
     }
@@ -685,29 +802,9 @@ final class VoiceCommandService: ObservableObject {
     private func detectWakeWord(in text: String, bypassCooldown: Bool = false) -> Bool {
         guard bypassCooldown || !wakeWordCooldownActive else { return false }
 
-        let lowercased = text.lowercased()
-        let wakeWordLower = wakeWord.lowercased()
-
-        // Check for exact match or common variations/misrecognitions
-        let variations = [
-            wakeWordLower,
-            // OK Vision variants (most reliable)
-            "ok vision",
-            "okay vision",
-            "o.k. vision",
-            "o k vision",
-            // Ok Vision variants
-            "hey vision",
-            "hi vision",
-            // Common misrecognitions
-            "a vision",
-            "heavy vision",
-            "have vision",
-            "obey vision",
-            "oak vision"
-        ]
-
-        let detected = variations.contains { lowercased.contains($0) }
+        // Exact match or common variations/misrecognitions, in English and Spanish (es-MX
+        // recognizer: "ok visión", "okey visión", "o k vision"…), case- and accent-insensitive.
+        let detected = WakeWordMatcher.firstMatch(in: text, wakeWord: wakeWord, includeMisheard: true) != nil
         if detected {
             print("[VoiceCommand] Detected wake word in: '\(text)'")
         }
@@ -716,24 +813,8 @@ final class VoiceCommandService: ObservableObject {
 
     /// Extract command text after wake word
     private func extractCommandAfterWakeWord(_ text: String) -> String {
-        let lowercased = text.lowercased()
-        let wakeWordLower = wakeWord.lowercased()
-
-        let variations = [
-            wakeWordLower,
-            "ok vision", "okay vision", "o.k. vision", "o k vision",
-            "hey vision", "hi vision",
-            "a vision", "heavy vision", "have vision", "obey vision", "oak vision"
-        ]
-
-        for variation in variations {
-            if let range = lowercased.range(of: variation) {
-                let afterWakeWord = String(text[range.upperBound...])
-                    .trimmingCharacters(in: .whitespaces)
-                return afterWakeWord
-            }
-        }
-        return ""
+        guard let m = WakeWordMatcher.firstMatch(in: text, wakeWord: wakeWord, includeMisheard: true) else { return "" }
+        return WakeWordMatcher.trimCommand(String(text[m.range.upperBound...]))
     }
 
     /// Handle wake word detection
@@ -766,13 +847,9 @@ final class VoiceCommandService: ObservableObject {
     private func handleCommandComplete(_ text: String) {
         // Remove wake word from beginning
         var command = text
-        let wakeWordLower = wakeWord.lowercased()
-
-        for prefix in [wakeWordLower, "hey vision", "ok vision", "okay vision"] {
-            if command.lowercased().hasPrefix(prefix) {
-                command = String(command.dropFirst(prefix.count)).trimmingCharacters(in: .whitespaces)
-                break
-            }
+        // Only a wake word at the very start is removed (any accent/spelling variant).
+        if let m = WakeWordMatcher.firstMatch(in: command, wakeWord: wakeWord, includeMisheard: false), m.offset == 0 {
+            command = WakeWordMatcher.trimCommand(String(command[m.range.upperBound...]))
         }
 
         guard !command.isEmpty else { return }

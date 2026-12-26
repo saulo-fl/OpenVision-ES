@@ -192,7 +192,7 @@ struct VoiceAgentView: View {
                     .foregroundColor(meetingNotes.isActive ? .orange : .white)
                     .padding(.horizontal, 4)
             }
-            .accessibilityLabel(meetingNotes.isActive ? "Stop meeting notes" : "Start meeting notes")
+            .accessibilityLabel(meetingNotes.isActive ? String(localized: "Stop meeting notes") : String(localized: "Start meeting notes"))
 
             // POV recording toggle (glasses video + as-heard audio → Photos).
             if glassesManager.isRegistered {
@@ -204,7 +204,7 @@ struct VoiceAgentView: View {
                         .foregroundColor(viewModel.isRecording ? .red : .white)
                         .padding(.horizontal, 4)
                 }
-                .accessibilityLabel(viewModel.isRecording ? "Stop recording" : "Record point of view")
+                .accessibilityLabel(viewModel.isRecording ? String(localized: "Stop recording") : String(localized: "Record point of view"))
             }
 
             // Glasses status
@@ -256,7 +256,7 @@ struct VoiceAgentView: View {
             }
             Text(meetingNotes.statusLine
                  ?? (meetingNotes.liveLine.isEmpty
-                     ? "Listening… say \(MeetingNotesLogic.stopHint(localeID: settingsManager.settings.meetingLanguage)) to finish."
+                     ? String(localized: "Listening… say \(MeetingNotesLogic.stopHint(localeID: settingsManager.settings.meetingLanguage)) to finish.")
                      : meetingNotes.liveLine))
                 .font(.caption)
                 .lineLimit(2)

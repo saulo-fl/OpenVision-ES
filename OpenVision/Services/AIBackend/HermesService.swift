@@ -211,12 +211,13 @@ final class HermesService: ObservableObject {
 
     /// Fallback for a Hermes gateway without the "voice-live" surface: prompt.submit has no
     /// system prompt, so the voice instructions ride along with each prompt instead.
-    nonisolated static let voicePreamble = "(Spoken through OpenVision smart glasses: reply in 1-3 short sentences, no markdown.) "
+    nonisolated static let voicePreamble = "(Hablado a través de los lentes inteligentes OpenVision: responde siempre en español de México, en 1-3 oraciones cortas, sin markdown.) "
 
     nonisolated static func systemPrompt(custom: String) -> String {
-        var parts = ["The user is talking to you through OpenVision, a voice assistant on smart glasses. "
-            + "Your reply is spoken aloud: answer conversationally in 1-3 short sentences, with no "
-            + "markdown, lists or links. If they share a photo, it's what they're looking at."]
+        var parts = ["El usuario te habla a través de OpenVision, un asistente de voz en lentes inteligentes. "
+            + "Responde siempre en español de México, sin importar el idioma en que te hablen. "
+            + "Tu respuesta se dice en voz alta: contesta de forma conversacional en 1-3 oraciones cortas, "
+            + "sin markdown, listas ni enlaces. Si comparte una foto, es lo que está viendo."]
         let custom = custom.trimmingCharacters(in: .whitespacesAndNewlines)
         if !custom.isEmpty { parts.append(custom) }
         return parts.joined(separator: "\n\n")

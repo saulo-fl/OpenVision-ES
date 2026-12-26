@@ -83,6 +83,9 @@ enum Constants {
         /// Default wake word
         static let defaultWakeWord = "Ok Vision"
 
+        /// Language the app listens and speaks in (Mexican Spanish)
+        static let speechLocale = "es-MX"
+
         /// Wake word cooldown to prevent double-detection (seconds)
         static let wakeWordCooldown: TimeInterval = 0.8
 
