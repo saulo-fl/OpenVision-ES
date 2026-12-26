@@ -1,3 +1,22 @@
+> [!NOTE]
+> **OpenVision-ES: versión en español de México.** Fork comunitario de
+> [rayl15/OpenVision](https://github.com/rayl15/OpenVision) (licencia MIT, todo el crédito del proyecto es de su
+> autor y colaboradores). Aquí la app **escucha, habla y responde en español**, con los menús traducidos.
+>
+> - **Escucha:** reconocimiento de voz en español de México. La palabra de activación sigue siendo «Ok Vision» y
+>   también se reconoce cuando se transcribe como «okey visión», «ok bisión» u «oye visión».
+> - **Órdenes de voz en español** (las de inglés siguen funcionando): «toma una foto», «¿qué estoy viendo?»,
+>   «detente», «cállate», «inicia video en vivo», «detén el video», «empieza a tomar notas», «deja de tomar notas»,
+>   «nueva conversación».
+> - **Respuestas:** todos los motores (Hermes, OpenClaw, OpenAI, Grok, Gemini, Apple Intelligence, local) llevan la
+>   instrucción de contestar en español de México. La voz por defecto es la de Apple en es-MX; la voz Kokoro solo
+>   tiene inglés.
+> - **Menús y permisos:** traducidos con un String Catalog (`OpenVision/Resources/*.xcstrings`).
+>
+> Se mantiene al día con el proyecto original. La compilación y la configuración son las mismas del original
+> ([SETUP.md](SETUP.md)). ¿Encontraste un texto en inglés o una orden que no entiende? Abre un *issue* o un *pull
+> request*: la ayuda es bienvenida.
+
 <p align="center">
   <img src="docs/images/banner.png" alt="OpenVision Banner" width="100%"/>
 </p>
